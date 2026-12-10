@@ -1,0 +1,7 @@
+$ C:\Users\yared\Desktop\TAC-376\Capstone\Retell\.venv\Scripts\python.exe -m retell.run --article C:\Users\yared\Desktop\TAC-376\Capstone\retell-eval\articles\a01\article.txt --audio C:\Users\yared\Desktop\TAC-376\Capstone\retell-eval\cases\c02\audio.m4a --key-points C:\Users\yared\Desktop\TAC-376\Capstone\retell-eval\articles\a01\key_points.json --tag exp1-noverify/c02 --out C:\Users\yared\Desktop\TAC-376\Capstone\retell-eval\results\exp1-noverify\c02\run2.json --set VERIFICATION_ENABLED=false
+exit 0  (34.7 s)
+--- stdout
+20261209-180543-259f6d  feedback  (cached transcript)  -> C:\Users\yared\Desktop\TAC-376\Capstone\retell-eval\results\exp1-noverify\c02\run2.json
+
+--- stderr
+

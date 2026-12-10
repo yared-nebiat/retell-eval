@@ -1,0 +1,119 @@
+{
+  "label": "baseline-m0",
+  "scored_at": "2026-12-10T02:03:41+00:00",
+  "cases": {
+    "m0": {
+      "type": "normal",
+      "acceptable_behavior": "Filler count within ±2 of the hand count",
+      "pass_rule": {
+        "status_must_match": true,
+        "min_key_point_agreement": null,
+        "min_key_point_agreement_lenient": null,
+        "max_false_wrong_flags": null,
+        "must_flag_wrong_claims": null,
+        "filler_tolerance": 2,
+        "pause_tolerance": null,
+        "wpm_tolerance_pct": null,
+        "pace_flag": null,
+        "max_credited_points": null,
+        "must_have_no_verdicts": null
+      },
+      "runs": [
+        {
+          "status": "feedback",
+          "expected_status": "feedback",
+          "status_match": true,
+          "kp_agreement": null,
+          "kp_agreement_lenient": null,
+          "kp_disagreements": {},
+          "system_verdicts": {
+            "kp1": "covered",
+            "kp2": "missed",
+            "kp3": "partial",
+            "kp4": "covered",
+            "kp5": "partial",
+            "kp6": "covered",
+            "kp7": "missed"
+          },
+          "unlabeled_system_kp_ids": [],
+          "credited_points": 5,
+          "wrong_claims_system": 0,
+          "false_wrong_flags": 0,
+          "missed_wrong_claims": 0,
+          "wrong_claim_matches": [],
+          "false_wrong_flag_excerpts": [],
+          "filler_count": 3,
+          "pause_count": 2,
+          "wpm": 126.8,
+          "filler_error": -8,
+          "pause_error": null,
+          "wpm_error_pct": null,
+          "pace_flag": "ok",
+          "checks": {
+            "status_must_match": true,
+            "filler_tolerance": false
+          },
+          "auto_pass": "fail",
+          "repeat": 1,
+          "run_id": "20261209-175359-956e62",
+          "result_file": "results\\baseline-m0\\m0\\run1.json",
+          "trace_found": true,
+          "git_commit": "e969181e241f7b182fc63a5d2b9f803826d5ca2a",
+          "deepgram_model": "general-nova-3 2026-11-13.34821",
+          "transcription_cache_used": true
+        },
+        {
+          "status": "feedback",
+          "expected_status": "feedback",
+          "status_match": true,
+          "kp_agreement": null,
+          "kp_agreement_lenient": null,
+          "kp_disagreements": {},
+          "system_verdicts": {
+            "kp1": "covered",
+            "kp2": "missed",
+            "kp3": "partial",
+            "kp4": "covered",
+            "kp5": "partial",
+            "kp6": "covered",
+            "kp7": "missed"
+          },
+          "unlabeled_system_kp_ids": [],
+          "credited_points": 5,
+          "wrong_claims_system": 0,
+          "false_wrong_flags": 0,
+          "missed_wrong_claims": 0,
+          "wrong_claim_matches": [],
+          "false_wrong_flag_excerpts": [],
+          "filler_count": 3,
+          "pause_count": 2,
+          "wpm": 126.8,
+          "filler_error": -8,
+          "pause_error": null,
+          "wpm_error_pct": null,
+          "pace_flag": "ok",
+          "checks": {
+            "status_must_match": true,
+            "filler_tolerance": false
+          },
+          "auto_pass": "fail",
+          "repeat": 2,
+          "run_id": "20261209-175435-258db9",
+          "result_file": "results\\baseline-m0\\m0\\run2.json",
+          "trace_found": true,
+          "git_commit": "e969181e241f7b182fc63a5d2b9f803826d5ca2a",
+          "deepgram_model": "general-nova-3 2026-11-13.34821",
+          "transcription_cache_used": true
+        }
+      ],
+      "consistency": {
+        "kp_verdicts_changed": 0,
+        "changed_kp_ids": [],
+        "status_changed": false
+      },
+      "repeats": 2,
+      "passes": 0,
+      "case_result": "fail"
+    }
+  }
+}

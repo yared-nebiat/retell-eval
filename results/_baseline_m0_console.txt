@@ -1,0 +1,20 @@
+Suite baseline-m0: label baseline-m0, cases m0, repeats 2, set none, expect tag baseline-v1.1
+App: C:\Users\yared\Desktop\TAC-376\Capstone\Retell
+  HEAD e969181e241f7b182fc63a5d2b9f803826d5ca2a  (baseline-v1.1, branch )
+  HEAD is baseline-v1.1, clean.
+  m0 run 1/2: exit 0  20261209-175359-956e62  feedback  (cached transcript)  -> C:\Users\yared\Desktop\TAC-376\Capstone\retell-eval\results\baseline-m0\m0\run1.json
+  m0 run 2/2: exit 0  20261209-175435-258db9  feedback  (cached transcript)  -> C:\Users\yared\Desktop\TAC-376\Capstone\retell-eval\results\baseline-m0\m0\run2.json
+
+Per run:
+case  rep run_id                   status       st=     kp   kp~ fWr mWr fill+- paus+-    wpm   wpm% auto    failed
+m0      1 20261209-175359-956e62   feedback     y        -     -   0   0     -8      -  126.8      - manual  
+m0      2 20261209-175435-258db9   feedback     y        -     -   0   0     -8      -  126.8      - manual  
+
+Per case:
+  m0    normal        manual  0/2 pass   verdicts changed across repeats: 0 []   status changed: False
+
+App commits in these runs: ['e969181e241f7b182fc63a5d2b9f803826d5ca2a']
+Deepgram models in these runs: ['general-nova-3 2026-11-13.34821']
+
+Created manual/baseline-m0.csv for your hand scores.
+exit 0

@@ -1,0 +1,7 @@
+label,case_id,repeat,run_id,auto_pass,feedback_quality_1to3,pass_fail_manual,notes,literal_word_labeled_filler_yes_no
+exp2-fillerclf,c01,1,20261209-181100-bfd41d,pass,,,,
+exp2-fillerclf,c01,2,20261209-181258-b1c4de,pass,,,,
+exp2-fillerclf,c05,1,20261209-181350-cf7071,fail,,,,
+exp2-fillerclf,c05,2,20261209-181440-6df89b,fail,,,,
+exp2-fillerclf,m0,1,20261209-181527-c7c897,pass,,,,
+exp2-fillerclf,m0,2,20261209-181620-e33f37,pass,,,,

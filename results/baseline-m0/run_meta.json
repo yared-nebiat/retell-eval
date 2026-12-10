@@ -1,0 +1,27 @@
+[
+  {
+    "started_at": "2026-12-10T01:53:58+00:00",
+    "cases": [
+      "m0"
+    ],
+    "skipped": {},
+    "repeats": 2,
+    "set": [],
+    "retranscribe": false,
+    "app": {
+      "head": "e969181e241f7b182fc63a5d2b9f803826d5ca2a",
+      "describe": "baseline-v1.1",
+      "branch": "",
+      "dirty": false,
+      "expect_tag": "baseline-v1.1",
+      "tag_commit": "e969181e241f7b182fc63a5d2b9f803826d5ca2a",
+      "head_is_tag": true,
+      "tree_matches_tag": true
+    },
+    "argv": [
+      "--suite",
+      "baseline-m0"
+    ],
+    "finished_at": "2026-12-10T01:55:09+00:00"
+  }
+]

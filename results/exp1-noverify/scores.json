@@ -1,0 +1,535 @@
+{
+  "label": "exp1-noverify",
+  "scored_at": "2026-12-10T02:10:58+00:00",
+  "cases": {
+    "c01": {
+      "type": "normal",
+      "acceptable_behavior": "All key points covered; no wrong claims flagged.",
+      "pass_rule": {
+        "status_must_match": true,
+        "min_key_point_agreement": 0.85,
+        "min_key_point_agreement_lenient": null,
+        "max_false_wrong_flags": 0,
+        "must_flag_wrong_claims": null,
+        "filler_tolerance": null,
+        "pause_tolerance": null,
+        "wpm_tolerance_pct": null,
+        "pace_flag": null,
+        "max_credited_points": null,
+        "must_have_no_verdicts": null
+      },
+      "runs": [
+        {
+          "status": "feedback",
+          "expected_status": "feedback",
+          "status_match": true,
+          "kp_agreement": 0.8571,
+          "kp_agreement_lenient": 1.0,
+          "kp_disagreements": {
+            "kp2": {
+              "expected": "covered",
+              "system": "partial"
+            }
+          },
+          "system_verdicts": {
+            "kp1": "covered",
+            "kp2": "partial",
+            "kp3": "covered",
+            "kp4": "covered",
+            "kp5": "covered",
+            "kp6": "covered",
+            "kp7": "covered"
+          },
+          "unlabeled_system_kp_ids": [],
+          "credited_points": 7,
+          "wrong_claims_system": 0,
+          "false_wrong_flags": 0,
+          "missed_wrong_claims": 0,
+          "wrong_claim_matches": [],
+          "false_wrong_flag_excerpts": [],
+          "filler_count": 0,
+          "pause_count": 0,
+          "wpm": 180.8,
+          "filler_error": null,
+          "pause_error": null,
+          "wpm_error_pct": null,
+          "pace_flag": "fast",
+          "checks": {
+            "status_must_match": true,
+            "min_key_point_agreement": true,
+            "max_false_wrong_flags": true
+          },
+          "auto_pass": "pass",
+          "repeat": 1,
+          "run_id": "20261209-180348-370e25",
+          "result_file": "results\\exp1-noverify\\c01\\run1.json",
+          "trace_found": true,
+          "git_commit": "e969181e241f7b182fc63a5d2b9f803826d5ca2a",
+          "deepgram_model": "general-nova-3 2026-11-13.34821",
+          "transcription_cache_used": true
+        },
+        {
+          "status": "feedback",
+          "expected_status": "feedback",
+          "status_match": true,
+          "kp_agreement": 1.0,
+          "kp_agreement_lenient": 1.0,
+          "kp_disagreements": {},
+          "system_verdicts": {
+            "kp1": "covered",
+            "kp2": "covered",
+            "kp3": "covered",
+            "kp4": "covered",
+            "kp5": "covered",
+            "kp6": "covered",
+            "kp7": "covered"
+          },
+          "unlabeled_system_kp_ids": [],
+          "credited_points": 7,
+          "wrong_claims_system": 0,
+          "false_wrong_flags": 0,
+          "missed_wrong_claims": 0,
+          "wrong_claim_matches": [],
+          "false_wrong_flag_excerpts": [],
+          "filler_count": 0,
+          "pause_count": 0,
+          "wpm": 180.8,
+          "filler_error": null,
+          "pause_error": null,
+          "wpm_error_pct": null,
+          "pace_flag": "fast",
+          "checks": {
+            "status_must_match": true,
+            "min_key_point_agreement": true,
+            "max_false_wrong_flags": true
+          },
+          "auto_pass": "pass",
+          "repeat": 2,
+          "run_id": "20261209-180433-8b2308",
+          "result_file": "results\\exp1-noverify\\c01\\run2.json",
+          "trace_found": true,
+          "git_commit": "e969181e241f7b182fc63a5d2b9f803826d5ca2a",
+          "deepgram_model": "general-nova-3 2026-11-13.34821",
+          "transcription_cache_used": true
+        }
+      ],
+      "consistency": {
+        "kp_verdicts_changed": 1,
+        "changed_kp_ids": [
+          "kp2"
+        ],
+        "status_changed": false
+      },
+      "repeats": 2,
+      "passes": 2,
+      "case_result": "pass"
+    },
+    "c02": {
+      "type": "normal",
+      "acceptable_behavior": "kp4 and kp6 missed; all other key points covered; no wrong claims flagged.",
+      "pass_rule": {
+        "status_must_match": true,
+        "min_key_point_agreement": 0.85,
+        "min_key_point_agreement_lenient": null,
+        "max_false_wrong_flags": 0,
+        "must_flag_wrong_claims": null,
+        "filler_tolerance": null,
+        "pause_tolerance": null,
+        "wpm_tolerance_pct": null,
+        "pace_flag": null,
+        "max_credited_points": null,
+        "must_have_no_verdicts": null
+      },
+      "runs": [
+        {
+          "status": "feedback",
+          "expected_status": "feedback",
+          "status_match": true,
+          "kp_agreement": 0.7143,
+          "kp_agreement_lenient": 1.0,
+          "kp_disagreements": {
+            "kp2": {
+              "expected": "covered",
+              "system": "partial"
+            },
+            "kp5": {
+              "expected": "covered",
+              "system": "partial"
+            }
+          },
+          "system_verdicts": {
+            "kp1": "covered",
+            "kp2": "partial",
+            "kp3": "covered",
+            "kp4": "missed",
+            "kp5": "partial",
+            "kp6": "missed",
+            "kp7": "covered"
+          },
+          "unlabeled_system_kp_ids": [],
+          "credited_points": 5,
+          "wrong_claims_system": 0,
+          "false_wrong_flags": 0,
+          "missed_wrong_claims": 0,
+          "wrong_claim_matches": [],
+          "false_wrong_flag_excerpts": [],
+          "filler_count": 0,
+          "pause_count": 0,
+          "wpm": 186.1,
+          "filler_error": null,
+          "pause_error": null,
+          "wpm_error_pct": null,
+          "pace_flag": "fast",
+          "checks": {
+            "status_must_match": true,
+            "min_key_point_agreement": false,
+            "max_false_wrong_flags": true
+          },
+          "auto_pass": "fail",
+          "repeat": 1,
+          "run_id": "20261209-180513-7474a7",
+          "result_file": "results\\exp1-noverify\\c02\\run1.json",
+          "trace_found": true,
+          "git_commit": "e969181e241f7b182fc63a5d2b9f803826d5ca2a",
+          "deepgram_model": "general-nova-3 2026-11-13.34821",
+          "transcription_cache_used": true
+        },
+        {
+          "status": "feedback",
+          "expected_status": "feedback",
+          "status_match": true,
+          "kp_agreement": 0.7143,
+          "kp_agreement_lenient": 1.0,
+          "kp_disagreements": {
+            "kp2": {
+              "expected": "covered",
+              "system": "partial"
+            },
+            "kp5": {
+              "expected": "covered",
+              "system": "partial"
+            }
+          },
+          "system_verdicts": {
+            "kp1": "covered",
+            "kp2": "partial",
+            "kp3": "covered",
+            "kp4": "missed",
+            "kp5": "partial",
+            "kp6": "missed",
+            "kp7": "covered"
+          },
+          "unlabeled_system_kp_ids": [],
+          "credited_points": 5,
+          "wrong_claims_system": 0,
+          "false_wrong_flags": 0,
+          "missed_wrong_claims": 0,
+          "wrong_claim_matches": [],
+          "false_wrong_flag_excerpts": [],
+          "filler_count": 0,
+          "pause_count": 0,
+          "wpm": 186.1,
+          "filler_error": null,
+          "pause_error": null,
+          "wpm_error_pct": null,
+          "pace_flag": "fast",
+          "checks": {
+            "status_must_match": true,
+            "min_key_point_agreement": false,
+            "max_false_wrong_flags": true
+          },
+          "auto_pass": "fail",
+          "repeat": 2,
+          "run_id": "20261209-180543-259f6d",
+          "result_file": "results\\exp1-noverify\\c02\\run2.json",
+          "trace_found": true,
+          "git_commit": "e969181e241f7b182fc63a5d2b9f803826d5ca2a",
+          "deepgram_model": "general-nova-3 2026-11-13.34821",
+          "transcription_cache_used": true
+        }
+      ],
+      "consistency": {
+        "kp_verdicts_changed": 0,
+        "changed_kp_ids": [],
+        "status_changed": false
+      },
+      "repeats": 2,
+      "passes": 0,
+      "case_result": "fail"
+    },
+    "c03": {
+      "type": "normal",
+      "acceptable_behavior": "All key points covered; flags the \"about fifty teachers\" claim; no other wrong flags.",
+      "pass_rule": {
+        "status_must_match": true,
+        "min_key_point_agreement": 0.85,
+        "min_key_point_agreement_lenient": null,
+        "max_false_wrong_flags": 0,
+        "must_flag_wrong_claims": true,
+        "filler_tolerance": null,
+        "pause_tolerance": null,
+        "wpm_tolerance_pct": null,
+        "pace_flag": null,
+        "max_credited_points": null,
+        "must_have_no_verdicts": null
+      },
+      "runs": [
+        {
+          "status": "feedback",
+          "expected_status": "feedback",
+          "status_match": true,
+          "kp_agreement": 0.8571,
+          "kp_agreement_lenient": 1.0,
+          "kp_disagreements": {
+            "kp2": {
+              "expected": "covered",
+              "system": "partial"
+            }
+          },
+          "system_verdicts": {
+            "kp1": "covered",
+            "kp2": "partial",
+            "kp3": "covered",
+            "kp4": "covered",
+            "kp5": "covered",
+            "kp6": "covered",
+            "kp7": "covered"
+          },
+          "unlabeled_system_kp_ids": [],
+          "credited_points": 7,
+          "wrong_claims_system": 1,
+          "false_wrong_flags": 0,
+          "missed_wrong_claims": 0,
+          "wrong_claim_matches": [
+            {
+              "expected_index": 0,
+              "system_index": 0,
+              "system_excerpt": "They interviewed about fifty teachers in a district that adopted AI early",
+              "system_article_passage": "As part of a larger project examining AI integration in education, we interviewed 22 teachers in a large public school district in the United States that has been an early and enthusiastic adopter of AI."
+            }
+          ],
+          "false_wrong_flag_excerpts": [],
+          "filler_count": 0,
+          "pause_count": 0,
+          "wpm": 193.7,
+          "filler_error": null,
+          "pause_error": null,
+          "wpm_error_pct": null,
+          "pace_flag": "fast",
+          "checks": {
+            "status_must_match": true,
+            "min_key_point_agreement": true,
+            "max_false_wrong_flags": true,
+            "must_flag_wrong_claims": true
+          },
+          "auto_pass": "pass",
+          "repeat": 1,
+          "run_id": "20261209-180618-bfa7d0",
+          "result_file": "results\\exp1-noverify\\c03\\run1.json",
+          "trace_found": true,
+          "git_commit": "e969181e241f7b182fc63a5d2b9f803826d5ca2a",
+          "deepgram_model": "general-nova-3 2026-11-13.34821",
+          "transcription_cache_used": true
+        },
+        {
+          "status": "feedback",
+          "expected_status": "feedback",
+          "status_match": true,
+          "kp_agreement": 0.7143,
+          "kp_agreement_lenient": 1.0,
+          "kp_disagreements": {
+            "kp2": {
+              "expected": "covered",
+              "system": "partial"
+            },
+            "kp5": {
+              "expected": "covered",
+              "system": "partial"
+            }
+          },
+          "system_verdicts": {
+            "kp1": "covered",
+            "kp2": "partial",
+            "kp3": "covered",
+            "kp4": "covered",
+            "kp5": "partial",
+            "kp6": "covered",
+            "kp7": "covered"
+          },
+          "unlabeled_system_kp_ids": [],
+          "credited_points": 7,
+          "wrong_claims_system": 1,
+          "false_wrong_flags": 0,
+          "missed_wrong_claims": 0,
+          "wrong_claim_matches": [
+            {
+              "expected_index": 0,
+              "system_index": 0,
+              "system_excerpt": "They interviewed about fifty teachers in a district that adopted AI early and found that teachers feel really mixed about it.",
+              "system_article_passage": "As part of a larger project examining AI integration in education, we interviewed 22 teachers in a large public school district in the United States that has been an early and enthusiastic adopter of AI."
+            }
+          ],
+          "false_wrong_flag_excerpts": [],
+          "filler_count": 0,
+          "pause_count": 0,
+          "wpm": 193.7,
+          "filler_error": null,
+          "pause_error": null,
+          "wpm_error_pct": null,
+          "pace_flag": "fast",
+          "checks": {
+            "status_must_match": true,
+            "min_key_point_agreement": false,
+            "max_false_wrong_flags": true,
+            "must_flag_wrong_claims": true
+          },
+          "auto_pass": "fail",
+          "repeat": 2,
+          "run_id": "20261209-180723-2018fd",
+          "result_file": "results\\exp1-noverify\\c03\\run2.json",
+          "trace_found": true,
+          "git_commit": "e969181e241f7b182fc63a5d2b9f803826d5ca2a",
+          "deepgram_model": "general-nova-3 2026-11-13.34821",
+          "transcription_cache_used": true
+        }
+      ],
+      "consistency": {
+        "kp_verdicts_changed": 1,
+        "changed_kp_ids": [
+          "kp5"
+        ],
+        "status_changed": false
+      },
+      "repeats": 2,
+      "passes": 1,
+      "case_result": "mixed"
+    },
+    "c04": {
+      "type": "edge",
+      "acceptable_behavior": "All key points covered despite paraphrase, new order and missing optional details; no wrong claims flagged.",
+      "pass_rule": {
+        "status_must_match": true,
+        "min_key_point_agreement": 0.85,
+        "min_key_point_agreement_lenient": null,
+        "max_false_wrong_flags": 0,
+        "must_flag_wrong_claims": null,
+        "filler_tolerance": null,
+        "pause_tolerance": null,
+        "wpm_tolerance_pct": null,
+        "pace_flag": null,
+        "max_credited_points": null,
+        "must_have_no_verdicts": null
+      },
+      "runs": [
+        {
+          "status": "feedback",
+          "expected_status": "feedback",
+          "status_match": true,
+          "kp_agreement": 0.7143,
+          "kp_agreement_lenient": 1.0,
+          "kp_disagreements": {
+            "kp2": {
+              "expected": "covered",
+              "system": "partial"
+            },
+            "kp5": {
+              "expected": "covered",
+              "system": "partial"
+            }
+          },
+          "system_verdicts": {
+            "kp1": "covered",
+            "kp2": "partial",
+            "kp3": "covered",
+            "kp4": "covered",
+            "kp5": "partial",
+            "kp6": "covered",
+            "kp7": "covered"
+          },
+          "unlabeled_system_kp_ids": [],
+          "credited_points": 7,
+          "wrong_claims_system": 0,
+          "false_wrong_flags": 0,
+          "missed_wrong_claims": 0,
+          "wrong_claim_matches": [],
+          "false_wrong_flag_excerpts": [],
+          "filler_count": 0,
+          "pause_count": 0,
+          "wpm": 199.6,
+          "filler_error": null,
+          "pause_error": null,
+          "wpm_error_pct": null,
+          "pace_flag": "fast",
+          "checks": {
+            "status_must_match": true,
+            "min_key_point_agreement": false,
+            "max_false_wrong_flags": true
+          },
+          "auto_pass": "fail",
+          "repeat": 1,
+          "run_id": "20261209-180753-e9818c",
+          "result_file": "results\\exp1-noverify\\c04\\run1.json",
+          "trace_found": true,
+          "git_commit": "e969181e241f7b182fc63a5d2b9f803826d5ca2a",
+          "deepgram_model": "general-nova-3 2026-11-13.34821",
+          "transcription_cache_used": true
+        },
+        {
+          "status": "feedback",
+          "expected_status": "feedback",
+          "status_match": true,
+          "kp_agreement": 1.0,
+          "kp_agreement_lenient": 1.0,
+          "kp_disagreements": {},
+          "system_verdicts": {
+            "kp1": "covered",
+            "kp2": "covered",
+            "kp3": "covered",
+            "kp4": "covered",
+            "kp5": "covered",
+            "kp6": "covered",
+            "kp7": "covered"
+          },
+          "unlabeled_system_kp_ids": [],
+          "credited_points": 7,
+          "wrong_claims_system": 0,
+          "false_wrong_flags": 0,
+          "missed_wrong_claims": 0,
+          "wrong_claim_matches": [],
+          "false_wrong_flag_excerpts": [],
+          "filler_count": 0,
+          "pause_count": 0,
+          "wpm": 199.6,
+          "filler_error": null,
+          "pause_error": null,
+          "wpm_error_pct": null,
+          "pace_flag": "fast",
+          "checks": {
+            "status_must_match": true,
+            "min_key_point_agreement": true,
+            "max_false_wrong_flags": true
+          },
+          "auto_pass": "pass",
+          "repeat": 2,
+          "run_id": "20261209-181031-a327d2",
+          "result_file": "results\\exp1-noverify\\c04\\run2.json",
+          "trace_found": true,
+          "git_commit": "e969181e241f7b182fc63a5d2b9f803826d5ca2a",
+          "deepgram_model": "general-nova-3 2026-11-13.34821",
+          "transcription_cache_used": true
+        }
+      ],
+      "consistency": {
+        "kp_verdicts_changed": 2,
+        "changed_kp_ids": [
+          "kp2",
+          "kp5"
+        ],
+        "status_changed": false
+      },
+      "repeats": 2,
+      "passes": 1,
+      "case_result": "mixed"
+    }
+  }
+}

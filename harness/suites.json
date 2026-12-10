@@ -1,0 +1,64 @@
+{
+  "_comment": "One entry per planned run: python harness/run_eval.py --suite <name>. Decided before any scoring; change only with a note in the write-up.",
+  "extra_cases": [
+    "m0"
+  ],
+  "suites": {
+    "baseline": {
+      "label": "baseline",
+      "cases": [
+        "c01",
+        "c02",
+        "c03",
+        "c04",
+        "c05",
+        "c09",
+        "c10",
+        "c11"
+      ],
+      "repeats": 2,
+      "set": [],
+      "expect_tag": "baseline-v1.1"
+    },
+    "baseline-m0": {
+      "label": "baseline-m0",
+      "cases": [
+        "m0"
+      ],
+      "repeats": 2,
+      "set": [],
+      "expect_tag": "baseline-v1.1"
+    },
+    "exp1": {
+      "label": "exp1-noverify",
+      "cases": [
+        "c01",
+        "c02",
+        "c03",
+        "c04"
+      ],
+      "repeats": 2,
+      "set": [
+        "VERIFICATION_ENABLED=false"
+      ],
+      "expect_tag": "baseline-v1.1"
+    },
+    "exp2": {
+      "label": "exp2-fillerclf",
+      "cases": [
+        "c01",
+        "c05",
+        "m0"
+      ],
+      "repeats": 2,
+      "set": [
+        "FILLER_CLASSIFIER_ENABLED=true"
+      ],
+      "expect_tag": "baseline-v1.1",
+      "manual_columns": [
+        "literal_word_labeled_filler_yes_no"
+      ],
+      "_note": "c01 is the regression case: judged by hand from the classify_fillers stage in each trace; any literal use labeled as a filler = regression (column literal_word_labeled_filler_yes_no)."
+    }
+  }
+}

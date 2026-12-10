@@ -1,0 +1,31 @@
+[
+  {
+    "started_at": "2026-12-10T02:10:59+00:00",
+    "cases": [
+      "c01",
+      "c05",
+      "m0"
+    ],
+    "skipped": {},
+    "repeats": 2,
+    "set": [
+      "FILLER_CLASSIFIER_ENABLED=true"
+    ],
+    "retranscribe": false,
+    "app": {
+      "head": "e969181e241f7b182fc63a5d2b9f803826d5ca2a",
+      "describe": "baseline-v1.1",
+      "branch": "",
+      "dirty": false,
+      "expect_tag": "baseline-v1.1",
+      "tag_commit": "e969181e241f7b182fc63a5d2b9f803826d5ca2a",
+      "head_is_tag": true,
+      "tree_matches_tag": true
+    },
+    "argv": [
+      "--suite",
+      "exp2"
+    ],
+    "finished_at": "2026-12-10T02:17:01+00:00"
+  }
+]

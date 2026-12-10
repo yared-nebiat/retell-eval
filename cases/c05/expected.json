@@ -1,0 +1,36 @@
+{
+  "case_id": "c05",
+  "article_id": "a01",
+  "labels_final": true,
+  "type": "normal",
+  "recording": "scripted",
+  "description": "Heavy fillers (13) and three long pauses (~4 s); covers only A, B, D, E, F.",
+  "acceptable_behavior": "kp1-kp5 covered; kp6 and kp7 missed; filler count within 2 of 13 and pause count within 1 of 3; no wrong claims flagged.",
+  "expected_status": "feedback",
+  "key_point_verdicts": {
+    "kp1": "covered",
+    "kp2": "covered",
+    "kp3": "covered",
+    "kp4": "covered",
+    "kp5": "covered",
+    "kp6": "missed",
+    "kp7": "missed"
+  },
+  "expected_wrong_claims": [],
+  "filler_count": 13,
+  "pause_count": 3,
+  "wpm": null,
+  "pass_rule": {
+    "status_must_match": true,
+    "min_key_point_agreement": 0.85,
+    "min_key_point_agreement_lenient": null,
+    "max_false_wrong_flags": 0,
+    "must_flag_wrong_claims": null,
+    "filler_tolerance": 2,
+    "pause_tolerance": 1,
+    "wpm_tolerance_pct": null,
+    "pace_flag": null,
+    "max_credited_points": null,
+    "must_have_no_verdicts": null
+  }
+}

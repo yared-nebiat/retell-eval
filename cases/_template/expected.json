@@ -1,0 +1,28 @@
+{
+  "case_id": "",
+  "article_id": "",
+  "labels_final": false,
+  "type": "",
+  "recording": "",
+  "description": "",
+  "acceptable_behavior": "",
+  "expected_status": null,
+  "key_point_verdicts": {},
+  "expected_wrong_claims": [],
+  "filler_count": null,
+  "pause_count": null,
+  "wpm": null,
+  "pass_rule": {
+    "status_must_match": null,
+    "min_key_point_agreement": null,
+    "min_key_point_agreement_lenient": null,
+    "max_false_wrong_flags": null,
+    "must_flag_wrong_claims": null,
+    "filler_tolerance": null,
+    "pause_tolerance": null,
+    "wpm_tolerance_pct": null,
+    "pace_flag": null,
+    "max_credited_points": null,
+    "must_have_no_verdicts": null
+  }
+}

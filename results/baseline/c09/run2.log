@@ -1,0 +1,8 @@
+$ C:\Users\yared\Desktop\TAC-376\Capstone\Retell\.venv\Scripts\python.exe -m retell.run --article C:\Users\yared\Desktop\TAC-376\Capstone\retell-eval\articles\a01\article.txt --audio C:\Users\yared\Desktop\TAC-376\Capstone\retell-eval\cases\c09\audio.m4a --key-points C:\Users\yared\Desktop\TAC-376\Capstone\retell-eval\articles\a01\key_points.json --tag baseline/c09 --out C:\Users\yared\Desktop\TAC-376\Capstone\retell-eval\results\baseline\c09\run2.json
+exit 0  (5.3 s)
+--- stdout
+20261209-175154-668bf0  mismatch  (cached transcript)  -> C:\Users\yared\Desktop\TAC-376\Capstone\retell-eval\results\baseline\c09\run2.json
+  This explanation doesn't seem to be about this article. The transcript discusses study techniques such as rereading and practice testing, which is completely unrelated to the article about generative AI in schools and educational inequalities.
+
+--- stderr
+

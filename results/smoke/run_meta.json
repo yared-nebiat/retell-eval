@@ -1,0 +1,36 @@
+[
+  {
+    "started_at": "2026-12-08T23:01:22+00:00",
+    "cases": [
+      "m0"
+    ],
+    "skipped": {},
+    "repeats": 1,
+    "set": [],
+    "retranscribe": false,
+    "app": {
+      "head": "13f7cbe55441c71cd5bb62e72fd61752d2b2e4de",
+      "describe": "m0-89-g13f7cbe",
+      "branch": "develop",
+      "dirty": false,
+      "expect_tag": "baseline-v1.1",
+      "tag_commit": "e969181e241f7b182fc63a5d2b9f803826d5ca2a",
+      "head_is_tag": false,
+      "tree_matches_tag": true
+    },
+    "argv": [
+      "--label",
+      "smoke",
+      "--cases-dir",
+      "../smoke/cases",
+      "--articles-dir",
+      "../smoke/articles",
+      "--repeats",
+      "1",
+      "--allow-unfinal",
+      "--expect-tag",
+      "baseline-v1.1"
+    ],
+    "finished_at": "2026-12-08T23:01:58+00:00"
+  }
+]

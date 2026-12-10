@@ -1,0 +1,355 @@
+{
+  "run_id": "20261209-181350-cf7071",
+  "status": "feedback",
+  "message": "Your feedback is ready.",
+  "reading_id": null,
+  "attempt_number": null,
+  "tag": "exp2-fillerclf/c05",
+  "key_point_version": "933081a13499",
+  "transcript": "Um, so this article is about, uh, teachers and AI. Basically, teaching was already, like, really strained before AI showed up. The main argument is that, um, how teachers use AI could decide whether it, you know, widens or narrows equity gaps. Teachers said it saves time, and it's like a partner for brainstorming ideas. But, uh, a lot of teachers don't have the, um, time or the training. And, like, research schools give more support, so, you know, the inequality grows. I think that's the main idea.",
+  "key_point_verdicts": [
+    {
+      "key_point_id": "kp1",
+      "key_point_text": "The teaching profession was already under long-standing strain before AI arrived.",
+      "verdict": "covered",
+      "evidence": "Basically, teaching was already, like, really strained before AI showed up.",
+      "explanation": "The student clearly states that teaching was already under significant strain prior to the arrival of AI."
+    },
+    {
+      "key_point_id": "kp2",
+      "key_point_text": "Because teachers matter most for student achievement, how they use AI may decide whether AI narrows or widens educational inequality.",
+      "verdict": "partial",
+      "evidence": "The main argument is that, um, how teachers use AI could decide whether it, you know, widens or narrows equity gaps.",
+      "explanation": "The student mentions that how teachers use AI determines equity gaps, but leaves out that teachers are the single most important factor in student achievement."
+    },
+    {
+      "key_point_id": "kp3",
+      "key_point_text": "Teachers in the authors' study said AI helps them by saving time and giving them a brainstorming partner that makes them feel less isolated.",
+      "verdict": "covered",
+      "evidence": "Teachers said it saves time, and it's like a partner for brainstorming ideas.",
+      "explanation": "The student captures the main benefits reported by teachers: saving time and having a brainstorming partner."
+    },
+    {
+      "key_point_id": "kp4",
+      "key_point_text": "Many teachers felt unable to benefit from AI because they lack the time, training and professional support to learn it.",
+      "verdict": "covered",
+      "evidence": "But, uh, a lot of teachers don't have the, um, time or the training.",
+      "explanation": "The student correctly notes that many teachers cannot benefit due to a lack of time and training."
+    },
+    {
+      "key_point_id": "kp5",
+      "key_point_text": "Past experience with new technologies shows that well-resourced schools support teachers better, so new technology tends to reinforce existing inequities.",
+      "verdict": "partial",
+      "evidence": "And, like, research schools give more support, so, you know, the inequality grows.",
+      "explanation": "The student notes that better-resourced schools provide more support leading to inequality, but omits that this is an established pattern seen in prior waves of technological innovation."
+    },
+    {
+      "key_point_id": "kp6",
+      "key_point_text": "Teaching and learning depend on human relationships, and that needs to be protected as AI comes in, because most students can't learn from information alone.",
+      "verdict": "missed",
+      "evidence": "",
+      "explanation": "The student does not mention the relational nature of teaching and learning or the need to preserve human relationships."
+    },
+    {
+      "key_point_id": "kp7",
+      "key_point_text": "The authors conclude that schools should take up AI based on teachers' real classroom experiences, with institutional support, rather than on what ed-tech companies promise.",
+      "verdict": "missed",
+      "evidence": "",
+      "explanation": "The student does not mention the authors' recommendation to rely on teachers' classroom experiences rather than ed-tech promises."
+    }
+  ],
+  "wrong_claims": [],
+  "delivery_metrics": {
+    "speaking_time_sec": 47.38,
+    "word_count": 88,
+    "non_filler_word_count": 75,
+    "wpm": 95.0,
+    "wpm_includes_fillers": false,
+    "filler_count": 11,
+    "fillers_per_min": 13.9,
+    "filler_counts_by_word": {
+      "um": 3,
+      "so": 1,
+      "uh": 2,
+      "basically": 1,
+      "like": 2,
+      "you know": 2
+    },
+    "fillers": [
+      {
+        "word": "um",
+        "start": 1.04,
+        "source": "word_list"
+      },
+      {
+        "word": "so",
+        "start": 1.28,
+        "source": "classifier"
+      },
+      {
+        "word": "uh",
+        "start": 3.28,
+        "source": "word_list"
+      },
+      {
+        "word": "basically",
+        "start": 5.04,
+        "source": "classifier"
+      },
+      {
+        "word": "like",
+        "start": 6.72,
+        "source": "classifier"
+      },
+      {
+        "word": "um",
+        "start": 15.38,
+        "source": "word_list"
+      },
+      {
+        "word": "you know",
+        "start": 18.18,
+        "source": "classifier"
+      },
+      {
+        "word": "uh",
+        "start": 31.03,
+        "source": "word_list"
+      },
+      {
+        "word": "um",
+        "start": 33.59,
+        "source": "word_list"
+      },
+      {
+        "word": "like",
+        "start": 36.23,
+        "source": "classifier"
+      },
+      {
+        "word": "you know",
+        "start": 38.79,
+        "source": "classifier"
+      }
+    ],
+    "pause_threshold_sec": 2.0,
+    "long_pauses": [
+      {
+        "start": 9.52,
+        "end": 13.71,
+        "duration_sec": 4.19,
+        "after_word": "up.",
+        "before_word": "The"
+      },
+      {
+        "start": 25.06,
+        "end": 30.63,
+        "duration_sec": 5.57,
+        "after_word": "ideas.",
+        "before_word": "But,"
+      },
+      {
+        "start": 40.15,
+        "end": 46.9,
+        "duration_sec": 6.75,
+        "after_word": "grows.",
+        "before_word": "I"
+      }
+    ],
+    "pace_by_segment": [
+      {
+        "segment": 1,
+        "start": 1.04,
+        "end": 16.83,
+        "word_count": 25,
+        "wpm": 95.0
+      },
+      {
+        "segment": 2,
+        "start": 16.83,
+        "end": 32.63,
+        "word_count": 28,
+        "wpm": 106.4
+      },
+      {
+        "segment": 3,
+        "start": 32.63,
+        "end": 48.42,
+        "word_count": 22,
+        "wpm": 83.6
+      }
+    ]
+  },
+  "structure_note": "You established a clear flow right away by introducing the core argument about equity gaps before moving into the contrast between AI's time-saving benefits and teachers' lack of training. Next time, instead of trailing off with 'I think that's the main idea,' wrap up with a deliberate concluding takeaway about what schools should do moving forward.",
+  "feedback": {
+    "content": [
+      "You covered 3 of 7 key points (2 partly, 2 missed).",
+      "Covered:",
+      "  - The teaching profession was already under long-standing strain before AI arrived. You said: \"Basically, teaching was already, like, really strained before AI showed up.\"",
+      "  - Teachers in the authors' study said AI helps them by saving time and giving them a brainstorming partner that makes them feel less isolated. You said: \"Teachers said it saves time, and it's like a partner for brainstorming ideas.\"",
+      "  - Many teachers felt unable to benefit from AI because they lack the time, training and professional support to learn it. You said: \"But, uh, a lot of teachers don't have the, um, time or the training.\"",
+      "Partly covered:",
+      "  - Because teachers matter most for student achievement, how they use AI may decide whether AI narrows or widens educational inequality. You said: \"The main argument is that, um, how teachers use AI could decide whether it, you know, widens or narrows equity gaps.\" (The student mentions that how teachers use AI determines equity gaps, but leaves out that teachers are the single most important factor in student achievement.)",
+      "  - Past experience with new technologies shows that well-resourced schools support teachers better, so new technology tends to reinforce existing inequities. You said: \"And, like, research schools give more support, so, you know, the inequality grows.\" (The student notes that better-resourced schools provide more support leading to inequality, but omits that this is an established pattern seen in prior waves of technological innovation.)",
+      "Missed:",
+      "  - Teaching and learning depend on human relationships, and that needs to be protected as AI comes in, because most students can't learn from information alone.",
+      "  - The authors conclude that schools should take up AI based on teachers' real classroom experiences, with institutional support, rather than on what ed-tech companies promise."
+    ],
+    "delivery": [
+      "Pace: 95 words per minute (target 110-170).",
+      "Pace by thirds of your explanation: 95 / 106 / 84 words per minute.",
+      "Filler words (um, uh, erm, mhm, hmm; and \"like\", \"you know\", \"basically\", \"so\" when used as fillers): 11 (13.9 per minute; target at most 4 per minute).",
+      "Long pauses (over 2 s): 3: 4.2 s after \"up.\" (0:09), 5.6 s after \"ideas.\" (0:25), 6.8 s after \"grows.\" (0:40)."
+    ],
+    "structure": [
+      "You established a clear flow right away by introducing the core argument about equity gaps before moving into the contrast between AI's time-saving benefits and teachers' lack of training. Next time, instead of trailing off with 'I think that's the main idea,' wrap up with a deliberate concluding takeaway about what schools should do moving forward."
+    ],
+    "text": "CONTENT\nYou covered 3 of 7 key points (2 partly, 2 missed).\nCovered:\n  - The teaching profession was already under long-standing strain before AI arrived. You said: \"Basically, teaching was already, like, really strained before AI showed up.\"\n  - Teachers in the authors' study said AI helps them by saving time and giving them a brainstorming partner that makes them feel less isolated. You said: \"Teachers said it saves time, and it's like a partner for brainstorming ideas.\"\n  - Many teachers felt unable to benefit from AI because they lack the time, training and professional support to learn it. You said: \"But, uh, a lot of teachers don't have the, um, time or the training.\"\nPartly covered:\n  - Because teachers matter most for student achievement, how they use AI may decide whether AI narrows or widens educational inequality. You said: \"The main argument is that, um, how teachers use AI could decide whether it, you know, widens or narrows equity gaps.\" (The student mentions that how teachers use AI determines equity gaps, but leaves out that teachers are the single most important factor in student achievement.)\n  - Past experience with new technologies shows that well-resourced schools support teachers better, so new technology tends to reinforce existing inequities. You said: \"And, like, research schools give more support, so, you know, the inequality grows.\" (The student notes that better-resourced schools provide more support leading to inequality, but omits that this is an established pattern seen in prior waves of technological innovation.)\nMissed:\n  - Teaching and learning depend on human relationships, and that needs to be protected as AI comes in, because most students can't learn from information alone.\n  - The authors conclude that schools should take up AI based on teachers' real classroom experiences, with institutional support, rather than on what ed-tech companies promise.\n\nDELIVERY\nPace: 95 words per minute (target 110-170).\nPace by thirds of your explanation: 95 / 106 / 84 words per minute.\nFiller words (um, uh, erm, mhm, hmm; and \"like\", \"you know\", \"basically\", \"so\" when used as fillers): 11 (13.9 per minute; target at most 4 per minute).\nLong pauses (over 2 s): 3: 4.2 s after \"up.\" (0:09), 5.6 s after \"ideas.\" (0:25), 6.8 s after \"grows.\" (0:40).\n\nSTRUCTURE\nYou established a clear flow right away by introducing the core argument about equity gaps before moving into the contrast between AI's time-saving benefits and teachers' lack of training. Next time, instead of trailing off with 'I think that's the main idea,' wrap up with a deliberate concluding takeaway about what schools should do moving forward."
+  },
+  "feedback_text": "CONTENT\nYou covered 3 of 7 key points (2 partly, 2 missed).\nCovered:\n  - The teaching profession was already under long-standing strain before AI arrived. You said: \"Basically, teaching was already, like, really strained before AI showed up.\"\n  - Teachers in the authors' study said AI helps them by saving time and giving them a brainstorming partner that makes them feel less isolated. You said: \"Teachers said it saves time, and it's like a partner for brainstorming ideas.\"\n  - Many teachers felt unable to benefit from AI because they lack the time, training and professional support to learn it. You said: \"But, uh, a lot of teachers don't have the, um, time or the training.\"\nPartly covered:\n  - Because teachers matter most for student achievement, how they use AI may decide whether AI narrows or widens educational inequality. You said: \"The main argument is that, um, how teachers use AI could decide whether it, you know, widens or narrows equity gaps.\" (The student mentions that how teachers use AI determines equity gaps, but leaves out that teachers are the single most important factor in student achievement.)\n  - Past experience with new technologies shows that well-resourced schools support teachers better, so new technology tends to reinforce existing inequities. You said: \"And, like, research schools give more support, so, you know, the inequality grows.\" (The student notes that better-resourced schools provide more support leading to inequality, but omits that this is an established pattern seen in prior waves of technological innovation.)\nMissed:\n  - Teaching and learning depend on human relationships, and that needs to be protected as AI comes in, because most students can't learn from information alone.\n  - The authors conclude that schools should take up AI based on teachers' real classroom experiences, with institutional support, rather than on what ed-tech companies promise.\n\nDELIVERY\nPace: 95 words per minute (target 110-170).\nPace by thirds of your explanation: 95 / 106 / 84 words per minute.\nFiller words (um, uh, erm, mhm, hmm; and \"like\", \"you know\", \"basically\", \"so\" when used as fillers): 11 (13.9 per minute; target at most 4 per minute).\nLong pauses (over 2 s): 3: 4.2 s after \"up.\" (0:09), 5.6 s after \"ideas.\" (0:25), 6.8 s after \"grows.\" (0:40).\n\nSTRUCTURE\nYou established a clear flow right away by introducing the core argument about equity gaps before moving into the contrast between AI's time-saving benefits and teachers' lack of training. Next time, instead of trailing off with 'I think that's the main idea,' wrap up with a deliberate concluding takeaway about what schools should do moving forward.",
+  "schedule": {
+    "counted": true,
+    "meets_targets": false,
+    "targets": {
+      "met": false,
+      "checks": [
+        {
+          "name": "coverage",
+          "value": 57.1,
+          "target": ">= 80%",
+          "met": false
+        },
+        {
+          "name": "wrong_claims",
+          "value": 0,
+          "target": "0",
+          "met": true
+        },
+        {
+          "name": "fillers",
+          "value": 13.9,
+          "target": "<= 4 per minute",
+          "met": false
+        },
+        {
+          "name": "pace",
+          "value": 95.0,
+          "target": "110-170 WPM",
+          "met": false
+        }
+      ]
+    },
+    "filler_target": {
+      "mode": "absolute",
+      "max_per_min": 4.0,
+      "basis": null
+    },
+    "partial_credit": 0.5,
+    "streak": 0,
+    "complete": false,
+    "gap": 1.0,
+    "gap_unit": "days",
+    "next_due_at": "2026-12-11T02:13:51+00:00",
+    "focus": [
+      {
+        "kind": "key_point",
+        "key_point_id": "kp2",
+        "text": "Because teachers matter most for student achievement, how they use AI may decide whether AI narrows or widens educational inequality.",
+        "verdict": "partial"
+      },
+      {
+        "kind": "key_point",
+        "key_point_id": "kp5",
+        "text": "Past experience with new technologies shows that well-resourced schools support teachers better, so new technology tends to reinforce existing inequities.",
+        "verdict": "partial"
+      },
+      {
+        "kind": "key_point",
+        "key_point_id": "kp6",
+        "text": "Teaching and learning depend on human relationships, and that needs to be protected as AI comes in, because most students can't learn from information alone.",
+        "verdict": "missed"
+      },
+      {
+        "kind": "key_point",
+        "key_point_id": "kp7",
+        "text": "The authors conclude that schools should take up AI based on teachers' real classroom experiences, with institutional support, rather than on what ed-tech companies promise.",
+        "verdict": "missed"
+      },
+      {
+        "kind": "fillers",
+        "text": "fillers: 13.9 (target <= 4 per minute)"
+      },
+      {
+        "kind": "pace",
+        "text": "pace: 95.0 (target 110-170 WPM)"
+      }
+    ]
+  },
+  "config": {
+    "DEEPGRAM_MODEL": "nova-3",
+    "GEMINI_MODEL": "gemini-3.8-flash",
+    "LLM_TEMPERATURE": 0.0,
+    "LLM_MAX_RETRIES": 3,
+    "LLM_RETRY_BASE_DELAY_SEC": 2.0,
+    "LLM_CALL_DELAY_SEC": 0.0,
+    "PROMPT_EXTRACT_KEY_POINTS": "extract_key_points_v2",
+    "PROMPT_GUARD_TOPIC": "guard_topic_v1",
+    "PROMPT_CLASSIFY_FILLERS": "classify_fillers_v1",
+    "PROMPT_CONTENT_CHECK": "content_check_v1",
+    "PROMPT_VERIFY": "verify_v1",
+    "PROMPT_STRUCTURE_FEEDBACK": "structure_feedback_v1",
+    "VERIFICATION_ENABLED": true,
+    "FILLER_CLASSIFIER_ENABLED": true,
+    "DEEPGRAM_FILLER_WORDS": true,
+    "FILLER_WORDS": [
+      "um",
+      "uh",
+      "erm",
+      "mhm",
+      "hmm"
+    ],
+    "CLASSIFIER_CANDIDATES": [
+      "like",
+      "you know",
+      "basically",
+      "so"
+    ],
+    "WPM_INCLUDES_FILLERS": false,
+    "PAUSE_THRESHOLD_SEC": 2.0,
+    "MIN_DURATION_SEC": 20.0,
+    "MIN_WORDS": 30,
+    "TARGET_COVERAGE_PCT": 80.0,
+    "PARTIAL_CREDIT": 0.5,
+    "FILLER_TARGET_MODE": "absolute",
+    "TARGET_MAX_FILLERS_PER_MIN": 4.0,
+    "TARGET_FILLER_IMPROVEMENT_PCT": 75.0,
+    "TARGET_MIN_WPM": 110.0,
+    "TARGET_MAX_WPM": 170.0,
+    "SCHEDULE_GAPS": [
+      1,
+      3,
+      7
+    ],
+    "STREAK_TO_COMPLETE": 2,
+    "DEMO_MODE": false,
+    "SIMULATE_TRANSCRIPTION_FAILURE": false,
+    "SIMULATE_LLM_FAILURE": false,
+    "DB_PATH": "data/retell.db",
+    "RECORDINGS_DIR": "data/recordings",
+    "TRANSCRIPT_CACHE_DIR": "data/transcript_cache",
+    "TRACES_DIR": "traces"
+  },
+  "models": {
+    "gemini": "gemini-3.8-flash",
+    "deepgram": "nova-3"
+  },
+  "prompt_versions": {
+    "guard_topic": "guard_topic_v1",
+    "classify_fillers": "classify_fillers_v1",
+    "content_check": "content_check_v1",
+    "verify": "verify_v1",
+    "structure_feedback": "structure_feedback_v1"
+  },
+  "git_commit": "e969181e241f7b182fc63a5d2b9f803826d5ca2a",
+  "transcription_cache_used": true
+}

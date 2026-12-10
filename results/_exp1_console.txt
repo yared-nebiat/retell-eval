@@ -1,0 +1,35 @@
+Suite exp1: label exp1-noverify, cases c01,c02,c03,c04, repeats 2, set ['VERIFICATION_ENABLED=false'], expect tag baseline-v1.1
+App: C:\Users\yared\Desktop\TAC-376\Capstone\Retell
+  HEAD e969181e241f7b182fc63a5d2b9f803826d5ca2a  (baseline-v1.1, branch )
+  HEAD is baseline-v1.1, clean.
+  c01 run 1/2: exit 0  20261209-180348-370e25  feedback  (cached transcript)  -> C:\Users\yared\Desktop\TAC-376\Capstone\retell-eval\results\exp1-noverify\c01\run1.json
+  c01 run 2/2: exit 0  20261209-180433-8b2308  feedback  (cached transcript)  -> C:\Users\yared\Desktop\TAC-376\Capstone\retell-eval\results\exp1-noverify\c01\run2.json
+  c02 run 1/2: exit 0  20261209-180513-7474a7  feedback  (cached transcript)  -> C:\Users\yared\Desktop\TAC-376\Capstone\retell-eval\results\exp1-noverify\c02\run1.json
+  c02 run 2/2: exit 0  20261209-180543-259f6d  feedback  (cached transcript)  -> C:\Users\yared\Desktop\TAC-376\Capstone\retell-eval\results\exp1-noverify\c02\run2.json
+  c03 run 1/2: exit 0  20261209-180618-bfa7d0  feedback  (cached transcript)  -> C:\Users\yared\Desktop\TAC-376\Capstone\retell-eval\results\exp1-noverify\c03\run1.json
+  c03 run 2/2: exit 0  20261209-180723-2018fd  feedback  (cached transcript)  -> C:\Users\yared\Desktop\TAC-376\Capstone\retell-eval\results\exp1-noverify\c03\run2.json
+  c04 run 1/2: exit 0  20261209-180753-e9818c  feedback  (cached transcript)  -> C:\Users\yared\Desktop\TAC-376\Capstone\retell-eval\results\exp1-noverify\c04\run1.json
+  c04 run 2/2: exit 0  20261209-181031-a327d2  feedback  (cached transcript)  -> C:\Users\yared\Desktop\TAC-376\Capstone\retell-eval\results\exp1-noverify\c04\run2.json
+
+Per run:
+case  rep run_id                   status       st=     kp   kp~ fWr mWr fill+- paus+-    wpm   wpm% auto    failed
+c01     1 20261209-180348-370e25   feedback     y      86%  100%   0   0      -      -  180.8      - pass    
+c01     2 20261209-180433-8b2308   feedback     y     100%  100%   0   0      -      -  180.8      - pass    
+c02     1 20261209-180513-7474a7   feedback     y      71%  100%   0   0      -      -  186.1      - fail    min_key_point_agreement
+c02     2 20261209-180543-259f6d   feedback     y      71%  100%   0   0      -      -  186.1      - fail    min_key_point_agreement
+c03     1 20261209-180618-bfa7d0   feedback     y      86%  100%   0   0      -      -  193.7      - pass    
+c03     2 20261209-180723-2018fd   feedback     y      71%  100%   0   0      -      -  193.7      - fail    min_key_point_agreement
+c04     1 20261209-180753-e9818c   feedback     y      71%  100%   0   0      -      -  199.6      - fail    min_key_point_agreement
+c04     2 20261209-181031-a327d2   feedback     y     100%  100%   0   0      -      -  199.6      - pass    
+
+Per case:
+  c01   normal        pass    2/2 pass   verdicts changed across repeats: 1 ['kp2']   status changed: False
+  c02   normal        fail    0/2 pass   verdicts changed across repeats: 0 []   status changed: False
+  c03   normal        mixed   1/2 pass   verdicts changed across repeats: 1 ['kp5']   status changed: False
+  c04   edge          mixed   1/2 pass   verdicts changed across repeats: 2 ['kp2', 'kp5']   status changed: False
+
+App commits in these runs: ['e969181e241f7b182fc63a5d2b9f803826d5ca2a']
+Deepgram models in these runs: ['general-nova-3 2026-11-13.34821']
+
+Created manual/exp1-noverify.csv for your hand scores.
+exit 0

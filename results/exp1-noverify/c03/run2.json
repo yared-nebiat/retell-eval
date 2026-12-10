@@ -1,0 +1,263 @@
+{
+  "run_id": "20261209-180723-2018fd",
+  "status": "feedback",
+  "message": "Your feedback is ready.",
+  "reading_id": null,
+  "attempt_number": null,
+  "tag": "exp1-noverify/c03",
+  "key_point_version": "933081a13499",
+  "transcript": "This article is about how teachers are dealing with generative AI. The authors point out that teaching was already a strained profession before AI showed up. Teachers have little time, few resources, and a lot of burnout. Their main argument is that how teachers end up using AI or not using it could decide whether AI narrows or widens the equity gaps between students. They interviewed about fifty teachers in a district that adopted AI early and found that teachers feel really mixed about it. On the positive side, teachers said AI saves them time and works like a thought partner for brainstorming, so they feel less isolated. But many teachers said they don't have the time or the training to learn how to use it. And because well resourced schools are much more likely to give teachers that kind of support, AI could end up reinforcing the inequalities that already exist. The authors also stressed that teaching is about relationships. A machine can give information, but most students need a relationship with the teacher to actually learn. So they argue that schools should support teachers properly and base decisions on what teachers and students actually experience instead of on what tech companies promise.",
+  "key_point_verdicts": [
+    {
+      "key_point_id": "kp1",
+      "key_point_text": "The teaching profession was already under long-standing strain before AI arrived.",
+      "verdict": "covered",
+      "evidence": "The authors point out that teaching was already a strained profession before AI showed up. Teachers have little time, few resources, and a lot of burnout.",
+      "explanation": "The student clearly explains that the teaching profession was already under strain before AI arrived."
+    },
+    {
+      "key_point_id": "kp2",
+      "key_point_text": "Because teachers matter most for student achievement, how they use AI may decide whether AI narrows or widens educational inequality.",
+      "verdict": "partial",
+      "evidence": "Their main argument is that how teachers end up using AI or not using it could decide whether AI narrows or widens the equity gaps between students.",
+      "explanation": "The student states that teacher AI usage affects equity gaps, but omits that this is because teachers are the primary factor influencing student achievement."
+    },
+    {
+      "key_point_id": "kp3",
+      "key_point_text": "Teachers in the authors' study said AI helps them by saving time and giving them a brainstorming partner that makes them feel less isolated.",
+      "verdict": "covered",
+      "evidence": "On the positive side, teachers said AI saves them time and works like a thought partner for brainstorming, so they feel less isolated.",
+      "explanation": "The student accurately captures that AI saves teachers time and serves as a thought partner that reduces isolation."
+    },
+    {
+      "key_point_id": "kp4",
+      "key_point_text": "Many teachers felt unable to benefit from AI because they lack the time, training and professional support to learn it.",
+      "verdict": "covered",
+      "evidence": "But many teachers said they don't have the time or the training to learn how to use it.",
+      "explanation": "The student states that teachers feel unable to benefit due to a lack of time and training."
+    },
+    {
+      "key_point_id": "kp5",
+      "key_point_text": "Past experience with new technologies shows that well-resourced schools support teachers better, so new technology tends to reinforce existing inequities.",
+      "verdict": "partial",
+      "evidence": "And because well resourced schools are much more likely to give teachers that kind of support, AI could end up reinforcing the inequalities that already exist.",
+      "explanation": "The student explains that well-resourced schools reinforce inequities by providing more support, but leaves out that this pattern is known from past experiences with new technology."
+    },
+    {
+      "key_point_id": "kp6",
+      "key_point_text": "Teaching and learning depend on human relationships, and that needs to be protected as AI comes in, because most students can't learn from information alone.",
+      "verdict": "covered",
+      "evidence": "The authors also stressed that teaching is about relationships. A machine can give information, but most students need a relationship with the teacher to actually learn.",
+      "explanation": "The student explains that learning requires human relationships rather than just receiving information from a machine."
+    },
+    {
+      "key_point_id": "kp7",
+      "key_point_text": "The authors conclude that schools should take up AI based on teachers' real classroom experiences, with institutional support, rather than on what ed-tech companies promise.",
+      "verdict": "covered",
+      "evidence": "So they argue that schools should support teachers properly and base decisions on what teachers and students actually experience instead of on what tech companies promise.",
+      "explanation": "The student clearly communicates the authors' recommendation regarding institutional support and relying on classroom experience over ed-tech promises."
+    }
+  ],
+  "wrong_claims": [
+    {
+      "transcript_excerpt": "They interviewed about fifty teachers in a district that adopted AI early and found that teachers feel really mixed about it.",
+      "article_passage": "As part of a larger project examining AI integration in education, we interviewed 22 teachers in a large public school district in the United States that has been an early and enthusiastic adopter of AI.",
+      "explanation": "The student states that the researchers interviewed about 50 teachers, whereas the article states that they interviewed 22 teachers."
+    }
+  ],
+  "delivery_metrics": {
+    "speaking_time_sec": 63.19,
+    "word_count": 204,
+    "non_filler_word_count": 204,
+    "wpm": 193.7,
+    "wpm_includes_fillers": false,
+    "filler_count": 0,
+    "fillers_per_min": 0.0,
+    "filler_counts_by_word": {},
+    "fillers": [],
+    "pause_threshold_sec": 2.0,
+    "long_pauses": [],
+    "pace_by_segment": [
+      {
+        "segment": 1,
+        "start": 1.28,
+        "end": 22.34,
+        "word_count": 69,
+        "wpm": 196.6
+      },
+      {
+        "segment": 2,
+        "start": 22.34,
+        "end": 43.41,
+        "word_count": 73,
+        "wpm": 207.9
+      },
+      {
+        "segment": 3,
+        "start": 43.41,
+        "end": 64.47,
+        "word_count": 62,
+        "wpm": 176.6
+      }
+    ]
+  },
+  "structure_note": "Your explanation followed a very clear and logical order, effectively grouping the pros and cons teachers reported before closing with the authors' final takeaway on supporting educators over tech company promises. For next time, try leading directly with the article's central argument about AI widening or narrowing equity gaps in your opening sentence, rather than starting with background details about pre-existing teacher strain and burnout.",
+  "feedback": {
+    "content": [
+      "You covered 5 of 7 key points (2 partly, 0 missed).",
+      "Covered:",
+      "  - The teaching profession was already under long-standing strain before AI arrived. You said: \"The authors point out that teaching was already a strained profession before AI showed up. Teachers have little time, few resources, and a lot of burnout.\"",
+      "  - Teachers in the authors' study said AI helps them by saving time and giving them a brainstorming partner that makes them feel less isolated. You said: \"On the positive side, teachers said AI saves them time and works like a thought partner for brainstorming, so they feel less isolated.\"",
+      "  - Many teachers felt unable to benefit from AI because they lack the time, training and professional support to learn it. You said: \"But many teachers said they don't have the time or the training to learn how to use it.\"",
+      "  - Teaching and learning depend on human relationships, and that needs to be protected as AI comes in, because most students can't learn from information alone. You said: \"The authors also stressed that teaching is about relationships. A machine can give information, but most students need a relationship with the teacher to actually learn.\"",
+      "  - The authors conclude that schools should take up AI based on teachers' real classroom experiences, with institutional support, rather than on what ed-tech companies promise. You said: \"So they argue that schools should support teachers properly and base decisions on what teachers and students actually experience instead of on what tech companies promise.\"",
+      "Partly covered:",
+      "  - Because teachers matter most for student achievement, how they use AI may decide whether AI narrows or widens educational inequality. You said: \"Their main argument is that how teachers end up using AI or not using it could decide whether AI narrows or widens the equity gaps between students.\" (The student states that teacher AI usage affects equity gaps, but omits that this is because teachers are the primary factor influencing student achievement.)",
+      "  - Past experience with new technologies shows that well-resourced schools support teachers better, so new technology tends to reinforce existing inequities. You said: \"And because well resourced schools are much more likely to give teachers that kind of support, AI could end up reinforcing the inequalities that already exist.\" (The student explains that well-resourced schools reinforce inequities by providing more support, but leaves out that this pattern is known from past experiences with new technology.)",
+      "Things you said that contradict the article:",
+      "  - You said: \"They interviewed about fifty teachers in a district that adopted AI early and found that teachers feel really mixed about it.\" The article says: \"As part of a larger project examining AI integration in education, we interviewed 22 teachers in a large public school district in the United States that has been an early and enthusiastic adopter of AI.\""
+    ],
+    "delivery": [
+      "Pace: 194 words per minute (target 110-170).",
+      "Pace by thirds of your explanation: 197 / 208 / 177 words per minute.",
+      "Filler words (um, uh, erm, mhm, hmm): 0 (0.0 per minute; target at most 4 per minute).",
+      "Long pauses (over 2 s): none."
+    ],
+    "structure": [
+      "Your explanation followed a very clear and logical order, effectively grouping the pros and cons teachers reported before closing with the authors' final takeaway on supporting educators over tech company promises. For next time, try leading directly with the article's central argument about AI widening or narrowing equity gaps in your opening sentence, rather than starting with background details about pre-existing teacher strain and burnout."
+    ],
+    "text": "CONTENT\nYou covered 5 of 7 key points (2 partly, 0 missed).\nCovered:\n  - The teaching profession was already under long-standing strain before AI arrived. You said: \"The authors point out that teaching was already a strained profession before AI showed up. Teachers have little time, few resources, and a lot of burnout.\"\n  - Teachers in the authors' study said AI helps them by saving time and giving them a brainstorming partner that makes them feel less isolated. You said: \"On the positive side, teachers said AI saves them time and works like a thought partner for brainstorming, so they feel less isolated.\"\n  - Many teachers felt unable to benefit from AI because they lack the time, training and professional support to learn it. You said: \"But many teachers said they don't have the time or the training to learn how to use it.\"\n  - Teaching and learning depend on human relationships, and that needs to be protected as AI comes in, because most students can't learn from information alone. You said: \"The authors also stressed that teaching is about relationships. A machine can give information, but most students need a relationship with the teacher to actually learn.\"\n  - The authors conclude that schools should take up AI based on teachers' real classroom experiences, with institutional support, rather than on what ed-tech companies promise. You said: \"So they argue that schools should support teachers properly and base decisions on what teachers and students actually experience instead of on what tech companies promise.\"\nPartly covered:\n  - Because teachers matter most for student achievement, how they use AI may decide whether AI narrows or widens educational inequality. You said: \"Their main argument is that how teachers end up using AI or not using it could decide whether AI narrows or widens the equity gaps between students.\" (The student states that teacher AI usage affects equity gaps, but omits that this is because teachers are the primary factor influencing student achievement.)\n  - Past experience with new technologies shows that well-resourced schools support teachers better, so new technology tends to reinforce existing inequities. You said: \"And because well resourced schools are much more likely to give teachers that kind of support, AI could end up reinforcing the inequalities that already exist.\" (The student explains that well-resourced schools reinforce inequities by providing more support, but leaves out that this pattern is known from past experiences with new technology.)\nThings you said that contradict the article:\n  - You said: \"They interviewed about fifty teachers in a district that adopted AI early and found that teachers feel really mixed about it.\" The article says: \"As part of a larger project examining AI integration in education, we interviewed 22 teachers in a large public school district in the United States that has been an early and enthusiastic adopter of AI.\"\n\nDELIVERY\nPace: 194 words per minute (target 110-170).\nPace by thirds of your explanation: 197 / 208 / 177 words per minute.\nFiller words (um, uh, erm, mhm, hmm): 0 (0.0 per minute; target at most 4 per minute).\nLong pauses (over 2 s): none.\n\nSTRUCTURE\nYour explanation followed a very clear and logical order, effectively grouping the pros and cons teachers reported before closing with the authors' final takeaway on supporting educators over tech company promises. For next time, try leading directly with the article's central argument about AI widening or narrowing equity gaps in your opening sentence, rather than starting with background details about pre-existing teacher strain and burnout."
+  },
+  "feedback_text": "CONTENT\nYou covered 5 of 7 key points (2 partly, 0 missed).\nCovered:\n  - The teaching profession was already under long-standing strain before AI arrived. You said: \"The authors point out that teaching was already a strained profession before AI showed up. Teachers have little time, few resources, and a lot of burnout.\"\n  - Teachers in the authors' study said AI helps them by saving time and giving them a brainstorming partner that makes them feel less isolated. You said: \"On the positive side, teachers said AI saves them time and works like a thought partner for brainstorming, so they feel less isolated.\"\n  - Many teachers felt unable to benefit from AI because they lack the time, training and professional support to learn it. You said: \"But many teachers said they don't have the time or the training to learn how to use it.\"\n  - Teaching and learning depend on human relationships, and that needs to be protected as AI comes in, because most students can't learn from information alone. You said: \"The authors also stressed that teaching is about relationships. A machine can give information, but most students need a relationship with the teacher to actually learn.\"\n  - The authors conclude that schools should take up AI based on teachers' real classroom experiences, with institutional support, rather than on what ed-tech companies promise. You said: \"So they argue that schools should support teachers properly and base decisions on what teachers and students actually experience instead of on what tech companies promise.\"\nPartly covered:\n  - Because teachers matter most for student achievement, how they use AI may decide whether AI narrows or widens educational inequality. You said: \"Their main argument is that how teachers end up using AI or not using it could decide whether AI narrows or widens the equity gaps between students.\" (The student states that teacher AI usage affects equity gaps, but omits that this is because teachers are the primary factor influencing student achievement.)\n  - Past experience with new technologies shows that well-resourced schools support teachers better, so new technology tends to reinforce existing inequities. You said: \"And because well resourced schools are much more likely to give teachers that kind of support, AI could end up reinforcing the inequalities that already exist.\" (The student explains that well-resourced schools reinforce inequities by providing more support, but leaves out that this pattern is known from past experiences with new technology.)\nThings you said that contradict the article:\n  - You said: \"They interviewed about fifty teachers in a district that adopted AI early and found that teachers feel really mixed about it.\" The article says: \"As part of a larger project examining AI integration in education, we interviewed 22 teachers in a large public school district in the United States that has been an early and enthusiastic adopter of AI.\"\n\nDELIVERY\nPace: 194 words per minute (target 110-170).\nPace by thirds of your explanation: 197 / 208 / 177 words per minute.\nFiller words (um, uh, erm, mhm, hmm): 0 (0.0 per minute; target at most 4 per minute).\nLong pauses (over 2 s): none.\n\nSTRUCTURE\nYour explanation followed a very clear and logical order, effectively grouping the pros and cons teachers reported before closing with the authors' final takeaway on supporting educators over tech company promises. For next time, try leading directly with the article's central argument about AI widening or narrowing equity gaps in your opening sentence, rather than starting with background details about pre-existing teacher strain and burnout.",
+  "schedule": {
+    "counted": true,
+    "meets_targets": false,
+    "targets": {
+      "met": false,
+      "checks": [
+        {
+          "name": "coverage",
+          "value": 85.7,
+          "target": ">= 80%",
+          "met": true
+        },
+        {
+          "name": "wrong_claims",
+          "value": 1,
+          "target": "0",
+          "met": false
+        },
+        {
+          "name": "fillers",
+          "value": 0.0,
+          "target": "<= 4 per minute",
+          "met": true
+        },
+        {
+          "name": "pace",
+          "value": 193.7,
+          "target": "110-170 WPM",
+          "met": false
+        }
+      ]
+    },
+    "filler_target": {
+      "mode": "absolute",
+      "max_per_min": 4.0,
+      "basis": null
+    },
+    "partial_credit": 0.5,
+    "streak": 0,
+    "complete": false,
+    "gap": 1.0,
+    "gap_unit": "days",
+    "next_due_at": "2026-12-11T02:07:23+00:00",
+    "focus": [
+      {
+        "kind": "key_point",
+        "key_point_id": "kp2",
+        "text": "Because teachers matter most for student achievement, how they use AI may decide whether AI narrows or widens educational inequality.",
+        "verdict": "partial"
+      },
+      {
+        "kind": "key_point",
+        "key_point_id": "kp5",
+        "text": "Past experience with new technologies shows that well-resourced schools support teachers better, so new technology tends to reinforce existing inequities.",
+        "verdict": "partial"
+      },
+      {
+        "kind": "wrong_claim",
+        "text": "You said \"They interviewed about fifty teachers in a district that adopted AI early and found that teachers feel really mixed about it.\", but the article says \"As part of a larger project examining AI integration in education, we interviewed 22 teachers in a large public school district in the United States that has been an early and enthusiastic adopter of AI.\""
+      },
+      {
+        "kind": "pace",
+        "text": "pace: 193.7 (target 110-170 WPM)"
+      }
+    ]
+  },
+  "config": {
+    "DEEPGRAM_MODEL": "nova-3",
+    "GEMINI_MODEL": "gemini-3.8-flash",
+    "LLM_TEMPERATURE": 0.0,
+    "LLM_MAX_RETRIES": 3,
+    "LLM_RETRY_BASE_DELAY_SEC": 2.0,
+    "LLM_CALL_DELAY_SEC": 0.0,
+    "PROMPT_EXTRACT_KEY_POINTS": "extract_key_points_v2",
+    "PROMPT_GUARD_TOPIC": "guard_topic_v1",
+    "PROMPT_CLASSIFY_FILLERS": "classify_fillers_v1",
+    "PROMPT_CONTENT_CHECK": "content_check_v1",
+    "PROMPT_VERIFY": "verify_v1",
+    "PROMPT_STRUCTURE_FEEDBACK": "structure_feedback_v1",
+    "VERIFICATION_ENABLED": false,
+    "FILLER_CLASSIFIER_ENABLED": false,
+    "DEEPGRAM_FILLER_WORDS": true,
+    "FILLER_WORDS": [
+      "um",
+      "uh",
+      "erm",
+      "mhm",
+      "hmm"
+    ],
+    "CLASSIFIER_CANDIDATES": [
+      "like",
+      "you know",
+      "basically",
+      "so"
+    ],
+    "WPM_INCLUDES_FILLERS": false,
+    "PAUSE_THRESHOLD_SEC": 2.0,
+    "MIN_DURATION_SEC": 20.0,
+    "MIN_WORDS": 30,
+    "TARGET_COVERAGE_PCT": 80.0,
+    "PARTIAL_CREDIT": 0.5,
+    "FILLER_TARGET_MODE": "absolute",
+    "TARGET_MAX_FILLERS_PER_MIN": 4.0,
+    "TARGET_FILLER_IMPROVEMENT_PCT": 75.0,
+    "TARGET_MIN_WPM": 110.0,
+    "TARGET_MAX_WPM": 170.0,
+    "SCHEDULE_GAPS": [
+      1,
+      3,
+      7
+    ],
+    "STREAK_TO_COMPLETE": 2,
+    "DEMO_MODE": false,
+    "SIMULATE_TRANSCRIPTION_FAILURE": false,
+    "SIMULATE_LLM_FAILURE": false,
+    "DB_PATH": "data/retell.db",
+    "RECORDINGS_DIR": "data/recordings",
+    "TRANSCRIPT_CACHE_DIR": "data/transcript_cache",
+    "TRACES_DIR": "traces"
+  },
+  "models": {
+    "gemini": "gemini-3.8-flash",
+    "deepgram": "nova-3"
+  },
+  "prompt_versions": {
+    "guard_topic": "guard_topic_v1",
+    "content_check": "content_check_v1",
+    "structure_feedback": "structure_feedback_v1"
+  },
+  "git_commit": "e969181e241f7b182fc63a5d2b9f803826d5ca2a",
+  "transcription_cache_used": true
+}

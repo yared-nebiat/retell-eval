@@ -1,0 +1,371 @@
+{
+  "label": "exp2-fillerclf",
+  "scored_at": "2026-12-10T02:17:02+00:00",
+  "cases": {
+    "c01": {
+      "type": "normal",
+      "acceptable_behavior": "All key points covered; no wrong claims flagged.",
+      "pass_rule": {
+        "status_must_match": true,
+        "min_key_point_agreement": 0.85,
+        "min_key_point_agreement_lenient": null,
+        "max_false_wrong_flags": 0,
+        "must_flag_wrong_claims": null,
+        "filler_tolerance": null,
+        "pause_tolerance": null,
+        "wpm_tolerance_pct": null,
+        "pace_flag": null,
+        "max_credited_points": null,
+        "must_have_no_verdicts": null
+      },
+      "runs": [
+        {
+          "status": "feedback",
+          "expected_status": "feedback",
+          "status_match": true,
+          "kp_agreement": 1.0,
+          "kp_agreement_lenient": 1.0,
+          "kp_disagreements": {},
+          "system_verdicts": {
+            "kp1": "covered",
+            "kp2": "covered",
+            "kp3": "covered",
+            "kp4": "covered",
+            "kp5": "covered",
+            "kp6": "covered",
+            "kp7": "covered"
+          },
+          "unlabeled_system_kp_ids": [],
+          "credited_points": 7,
+          "wrong_claims_system": 0,
+          "false_wrong_flags": 0,
+          "missed_wrong_claims": 0,
+          "wrong_claim_matches": [],
+          "false_wrong_flag_excerpts": [],
+          "filler_count": 0,
+          "pause_count": 0,
+          "wpm": 180.8,
+          "filler_error": null,
+          "pause_error": null,
+          "wpm_error_pct": null,
+          "pace_flag": "fast",
+          "checks": {
+            "status_must_match": true,
+            "min_key_point_agreement": true,
+            "max_false_wrong_flags": true
+          },
+          "auto_pass": "pass",
+          "repeat": 1,
+          "run_id": "20261209-181100-bfd41d",
+          "result_file": "results\\exp2-fillerclf\\c01\\run1.json",
+          "trace_found": true,
+          "git_commit": "e969181e241f7b182fc63a5d2b9f803826d5ca2a",
+          "deepgram_model": "general-nova-3 2026-11-13.34821",
+          "transcription_cache_used": true
+        },
+        {
+          "status": "feedback",
+          "expected_status": "feedback",
+          "status_match": true,
+          "kp_agreement": 1.0,
+          "kp_agreement_lenient": 1.0,
+          "kp_disagreements": {},
+          "system_verdicts": {
+            "kp1": "covered",
+            "kp2": "covered",
+            "kp3": "covered",
+            "kp4": "covered",
+            "kp5": "covered",
+            "kp6": "covered",
+            "kp7": "covered"
+          },
+          "unlabeled_system_kp_ids": [],
+          "credited_points": 7,
+          "wrong_claims_system": 0,
+          "false_wrong_flags": 0,
+          "missed_wrong_claims": 0,
+          "wrong_claim_matches": [],
+          "false_wrong_flag_excerpts": [],
+          "filler_count": 0,
+          "pause_count": 0,
+          "wpm": 180.8,
+          "filler_error": null,
+          "pause_error": null,
+          "wpm_error_pct": null,
+          "pace_flag": "fast",
+          "checks": {
+            "status_must_match": true,
+            "min_key_point_agreement": true,
+            "max_false_wrong_flags": true
+          },
+          "auto_pass": "pass",
+          "repeat": 2,
+          "run_id": "20261209-181258-b1c4de",
+          "result_file": "results\\exp2-fillerclf\\c01\\run2.json",
+          "trace_found": true,
+          "git_commit": "e969181e241f7b182fc63a5d2b9f803826d5ca2a",
+          "deepgram_model": "general-nova-3 2026-11-13.34821",
+          "transcription_cache_used": true
+        }
+      ],
+      "consistency": {
+        "kp_verdicts_changed": 0,
+        "changed_kp_ids": [],
+        "status_changed": false
+      },
+      "repeats": 2,
+      "passes": 2,
+      "case_result": "pass"
+    },
+    "c05": {
+      "type": "normal",
+      "acceptable_behavior": "kp1-kp5 covered; kp6 and kp7 missed; filler count within 2 of 13 and pause count within 1 of 3; no wrong claims flagged.",
+      "pass_rule": {
+        "status_must_match": true,
+        "min_key_point_agreement": 0.85,
+        "min_key_point_agreement_lenient": null,
+        "max_false_wrong_flags": 0,
+        "must_flag_wrong_claims": null,
+        "filler_tolerance": 2,
+        "pause_tolerance": 1,
+        "wpm_tolerance_pct": null,
+        "pace_flag": null,
+        "max_credited_points": null,
+        "must_have_no_verdicts": null
+      },
+      "runs": [
+        {
+          "status": "feedback",
+          "expected_status": "feedback",
+          "status_match": true,
+          "kp_agreement": 0.7143,
+          "kp_agreement_lenient": 1.0,
+          "kp_disagreements": {
+            "kp2": {
+              "expected": "covered",
+              "system": "partial"
+            },
+            "kp5": {
+              "expected": "covered",
+              "system": "partial"
+            }
+          },
+          "system_verdicts": {
+            "kp1": "covered",
+            "kp2": "partial",
+            "kp3": "covered",
+            "kp4": "covered",
+            "kp5": "partial",
+            "kp6": "missed",
+            "kp7": "missed"
+          },
+          "unlabeled_system_kp_ids": [],
+          "credited_points": 5,
+          "wrong_claims_system": 0,
+          "false_wrong_flags": 0,
+          "missed_wrong_claims": 0,
+          "wrong_claim_matches": [],
+          "false_wrong_flag_excerpts": [],
+          "filler_count": 11,
+          "pause_count": 3,
+          "wpm": 95.0,
+          "filler_error": -2,
+          "pause_error": 0,
+          "wpm_error_pct": null,
+          "pace_flag": "slow",
+          "checks": {
+            "status_must_match": true,
+            "min_key_point_agreement": false,
+            "max_false_wrong_flags": true,
+            "filler_tolerance": true,
+            "pause_tolerance": true
+          },
+          "auto_pass": "fail",
+          "repeat": 1,
+          "run_id": "20261209-181350-cf7071",
+          "result_file": "results\\exp2-fillerclf\\c05\\run1.json",
+          "trace_found": true,
+          "git_commit": "e969181e241f7b182fc63a5d2b9f803826d5ca2a",
+          "deepgram_model": "general-nova-3 2026-11-13.34821",
+          "transcription_cache_used": true
+        },
+        {
+          "status": "feedback",
+          "expected_status": "feedback",
+          "status_match": true,
+          "kp_agreement": 0.7143,
+          "kp_agreement_lenient": 1.0,
+          "kp_disagreements": {
+            "kp2": {
+              "expected": "covered",
+              "system": "partial"
+            },
+            "kp5": {
+              "expected": "covered",
+              "system": "partial"
+            }
+          },
+          "system_verdicts": {
+            "kp1": "covered",
+            "kp2": "partial",
+            "kp3": "covered",
+            "kp4": "covered",
+            "kp5": "partial",
+            "kp6": "missed",
+            "kp7": "missed"
+          },
+          "unlabeled_system_kp_ids": [],
+          "credited_points": 5,
+          "wrong_claims_system": 0,
+          "false_wrong_flags": 0,
+          "missed_wrong_claims": 0,
+          "wrong_claim_matches": [],
+          "false_wrong_flag_excerpts": [],
+          "filler_count": 11,
+          "pause_count": 3,
+          "wpm": 95.0,
+          "filler_error": -2,
+          "pause_error": 0,
+          "wpm_error_pct": null,
+          "pace_flag": "slow",
+          "checks": {
+            "status_must_match": true,
+            "min_key_point_agreement": false,
+            "max_false_wrong_flags": true,
+            "filler_tolerance": true,
+            "pause_tolerance": true
+          },
+          "auto_pass": "fail",
+          "repeat": 2,
+          "run_id": "20261209-181440-6df89b",
+          "result_file": "results\\exp2-fillerclf\\c05\\run2.json",
+          "trace_found": true,
+          "git_commit": "e969181e241f7b182fc63a5d2b9f803826d5ca2a",
+          "deepgram_model": "general-nova-3 2026-11-13.34821",
+          "transcription_cache_used": true
+        }
+      ],
+      "consistency": {
+        "kp_verdicts_changed": 0,
+        "changed_kp_ids": [],
+        "status_changed": false
+      },
+      "repeats": 2,
+      "passes": 0,
+      "case_result": "fail"
+    },
+    "m0": {
+      "type": "normal",
+      "acceptable_behavior": "Filler count within ±2 of the hand count",
+      "pass_rule": {
+        "status_must_match": true,
+        "min_key_point_agreement": null,
+        "min_key_point_agreement_lenient": null,
+        "max_false_wrong_flags": null,
+        "must_flag_wrong_claims": null,
+        "filler_tolerance": 2,
+        "pause_tolerance": null,
+        "wpm_tolerance_pct": null,
+        "pace_flag": null,
+        "max_credited_points": null,
+        "must_have_no_verdicts": null
+      },
+      "runs": [
+        {
+          "status": "feedback",
+          "expected_status": "feedback",
+          "status_match": true,
+          "kp_agreement": null,
+          "kp_agreement_lenient": null,
+          "kp_disagreements": {},
+          "system_verdicts": {
+            "kp1": "covered",
+            "kp2": "missed",
+            "kp3": "partial",
+            "kp4": "covered",
+            "kp5": "partial",
+            "kp6": "covered",
+            "kp7": "missed"
+          },
+          "unlabeled_system_kp_ids": [],
+          "credited_points": 5,
+          "wrong_claims_system": 0,
+          "false_wrong_flags": 0,
+          "missed_wrong_claims": 0,
+          "wrong_claim_matches": [],
+          "false_wrong_flag_excerpts": [],
+          "filler_count": 9,
+          "pause_count": 2,
+          "wpm": 115.7,
+          "filler_error": -2,
+          "pause_error": null,
+          "wpm_error_pct": null,
+          "pace_flag": "ok",
+          "checks": {
+            "status_must_match": true,
+            "filler_tolerance": true
+          },
+          "auto_pass": "pass",
+          "repeat": 1,
+          "run_id": "20261209-181527-c7c897",
+          "result_file": "results\\exp2-fillerclf\\m0\\run1.json",
+          "trace_found": true,
+          "git_commit": "e969181e241f7b182fc63a5d2b9f803826d5ca2a",
+          "deepgram_model": "general-nova-3 2026-11-13.34821",
+          "transcription_cache_used": true
+        },
+        {
+          "status": "feedback",
+          "expected_status": "feedback",
+          "status_match": true,
+          "kp_agreement": null,
+          "kp_agreement_lenient": null,
+          "kp_disagreements": {},
+          "system_verdicts": {
+            "kp1": "covered",
+            "kp2": "missed",
+            "kp3": "partial",
+            "kp4": "covered",
+            "kp5": "partial",
+            "kp6": "covered",
+            "kp7": "missed"
+          },
+          "unlabeled_system_kp_ids": [],
+          "credited_points": 5,
+          "wrong_claims_system": 0,
+          "false_wrong_flags": 0,
+          "missed_wrong_claims": 0,
+          "wrong_claim_matches": [],
+          "false_wrong_flag_excerpts": [],
+          "filler_count": 9,
+          "pause_count": 2,
+          "wpm": 115.7,
+          "filler_error": -2,
+          "pause_error": null,
+          "wpm_error_pct": null,
+          "pace_flag": "ok",
+          "checks": {
+            "status_must_match": true,
+            "filler_tolerance": true
+          },
+          "auto_pass": "pass",
+          "repeat": 2,
+          "run_id": "20261209-181620-e33f37",
+          "result_file": "results\\exp2-fillerclf\\m0\\run2.json",
+          "trace_found": true,
+          "git_commit": "e969181e241f7b182fc63a5d2b9f803826d5ca2a",
+          "deepgram_model": "general-nova-3 2026-11-13.34821",
+          "transcription_cache_used": true
+        }
+      ],
+      "consistency": {
+        "kp_verdicts_changed": 0,
+        "changed_kp_ids": [],
+        "status_changed": false
+      },
+      "repeats": 2,
+      "passes": 2,
+      "case_result": "pass"
+    }
+  }
+}

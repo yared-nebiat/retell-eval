@@ -1,0 +1,7 @@
+$ C:\Users\yared\Desktop\TAC-376\Capstone\Retell\.venv\Scripts\python.exe -m retell.run --article C:\Users\yared\Desktop\TAC-376\Capstone\retell-eval\articles\a01\article.txt --audio C:\Users\yared\Desktop\TAC-376\Capstone\retell-eval\cases\c01\audio.m4a --key-points C:\Users\yared\Desktop\TAC-376\Capstone\retell-eval\articles\a01\key_points.json --tag baseline/c01 --out C:\Users\yared\Desktop\TAC-376\Capstone\retell-eval\results\baseline\c01\run1.json
+exit 0  (113.0 s)
+--- stdout
+20261209-174331-a4a60f  feedback  (new transcript)  -> C:\Users\yared\Desktop\TAC-376\Capstone\retell-eval\results\baseline\c01\run1.json
+
+--- stderr
+

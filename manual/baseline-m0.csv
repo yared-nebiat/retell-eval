@@ -1,0 +1,3 @@
+label,case_id,repeat,run_id,auto_pass,feedback_quality_1to3,pass_fail_manual,notes
+baseline-m0,m0,1,20261209-175359-956e62,manual,,,
+baseline-m0,m0,2,20261209-175435-258db9,manual,,,

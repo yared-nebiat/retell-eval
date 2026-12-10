@@ -1,0 +1,299 @@
+{
+  "run_id": "20261209-175435-258db9",
+  "status": "feedback",
+  "message": "Your feedback is ready.",
+  "reading_id": null,
+  "attempt_number": null,
+  "tag": "baseline-m0/m0",
+  "key_point_version": "3cfb2d8ed9bc",
+  "transcript": "Um, so this article was about why rereading doesn't really work. Basically, the author argues that, uh, students reread because it feels productive. It's like a mirage. Looks like learning, but it isn't. And, like, the main evidence came from a big review in twenty thirteen that, um, rated different study techniques. You know, practice testing and spacing came out on top. The author asks whether you know the material or just recognize it. So the solution is to test yourself a few days apart. I think that's, like, the main idea. You know?",
+  "key_point_verdicts": [
+    {
+      "key_point_id": "kp1",
+      "key_point_text": "Many students study by rereading, easily mistaking increasing familiarity with the material for actual learning.",
+      "verdict": "covered",
+      "evidence": "Basically, the author argues that, uh, students reread because it feels productive. It's like a mirage. Looks like learning, but it isn't.",
+      "explanation": "The student explains that students reread because it feels productive and resembles learning when it is not."
+    },
+    {
+      "key_point_id": "kp2",
+      "key_point_text": "Rereading fosters recognition rather than the ability to independently recall and explain information.",
+      "verdict": "missed",
+      "evidence": "",
+      "explanation": "The student does not mention that rereading creates recognition rather than the ability to recall and explain material independently."
+    },
+    {
+      "key_point_id": "kp3",
+      "key_point_text": "A large review of study techniques rated rereading, highlighting, and summarizing as low in utility.",
+      "verdict": "partial",
+      "evidence": "And, like, the main evidence came from a big review in twenty thirteen that, um, rated different study techniques.",
+      "explanation": "The student mentions the 2013 review evaluating study techniques, but does not state that rereading, highlighting, and summarizing were rated low utility."
+    },
+    {
+      "key_point_id": "kp4",
+      "key_point_text": "Practice testing and distributed practice were identified as the two most effective techniques.",
+      "verdict": "covered",
+      "evidence": "You know, practice testing and spacing came out on top.",
+      "explanation": "The student notes that practice testing and spacing (distributed practice) were the top techniques."
+    },
+    {
+      "key_point_id": "kp5",
+      "key_point_text": "Rereading only tests whether a student recognizes information, whereas retrieval assesses genuine knowledge.",
+      "verdict": "partial",
+      "evidence": "The author asks whether you know the material or just recognize it.",
+      "explanation": "The student mentions knowing versus recognizing information, but omits linking them specifically to retrieval versus rereading."
+    },
+    {
+      "key_point_id": "kp6",
+      "key_point_text": "Rather than rereading, students ought to test themselves on the content across intervals of a few days.",
+      "verdict": "covered",
+      "evidence": "So the solution is to test yourself a few days apart.",
+      "explanation": "The student states the recommended solution of self-testing spaced a few days apart."
+    },
+    {
+      "key_point_id": "kp7",
+      "key_point_text": "Although retrieval takes more effort than rereading, that difficulty produces durable learning.",
+      "verdict": "missed",
+      "evidence": "",
+      "explanation": "The student does not mention that the effort required by retrieval is what makes learning durable."
+    }
+  ],
+  "wrong_claims": [],
+  "delivery_metrics": {
+    "speaking_time_sec": 43.04,
+    "word_count": 94,
+    "non_filler_word_count": 91,
+    "wpm": 126.8,
+    "wpm_includes_fillers": false,
+    "filler_count": 3,
+    "fillers_per_min": 4.2,
+    "filler_counts_by_word": {
+      "um": 2,
+      "uh": 1
+    },
+    "fillers": [
+      {
+        "word": "um",
+        "start": 1.76,
+        "source": "word_list"
+      },
+      {
+        "word": "uh",
+        "start": 8.24,
+        "source": "word_list"
+      },
+      {
+        "word": "um",
+        "start": 23.09,
+        "source": "word_list"
+      }
+    ],
+    "pause_threshold_sec": 2.0,
+    "long_pauses": [
+      {
+        "start": 11.52,
+        "end": 14.45,
+        "duration_sec": 2.93,
+        "after_word": "productive.",
+        "before_word": "It's"
+      },
+      {
+        "start": 34.5,
+        "end": 37.78,
+        "duration_sec": 3.28,
+        "after_word": "it.",
+        "before_word": "So"
+      }
+    ],
+    "pace_by_segment": [
+      {
+        "segment": 1,
+        "start": 1.76,
+        "end": 16.11,
+        "word_count": 25,
+        "wpm": 104.5
+      },
+      {
+        "segment": 2,
+        "start": 16.11,
+        "end": 30.46,
+        "word_count": 34,
+        "wpm": 142.2
+      },
+      {
+        "segment": 3,
+        "start": 30.46,
+        "end": 44.8,
+        "word_count": 32,
+        "wpm": 133.8
+      }
+    ]
+  },
+  "structure_note": "You structured your explanation well by opening directly with the main idea that rereading does not work, followed by a logical progression from the problem to the research evidence and the proposed solution. Next time, instead of trailing off with 'I think that's, like, the main idea,' close with a deliberate final sentence that ties your points together into a clear takeaway.",
+  "feedback": {
+    "content": [
+      "You covered 3 of 7 key points (2 partly, 2 missed).",
+      "Covered:",
+      "  - Many students study by rereading, easily mistaking increasing familiarity with the material for actual learning. You said: \"Basically, the author argues that, uh, students reread because it feels productive. It's like a mirage. Looks like learning, but it isn't.\"",
+      "  - Practice testing and distributed practice were identified as the two most effective techniques. You said: \"You know, practice testing and spacing came out on top.\"",
+      "  - Rather than rereading, students ought to test themselves on the content across intervals of a few days. You said: \"So the solution is to test yourself a few days apart.\"",
+      "Partly covered:",
+      "  - A large review of study techniques rated rereading, highlighting, and summarizing as low in utility. You said: \"And, like, the main evidence came from a big review in twenty thirteen that, um, rated different study techniques.\" (The student mentions the 2013 review evaluating study techniques, but does not state that rereading, highlighting, and summarizing were rated low utility.)",
+      "  - Rereading only tests whether a student recognizes information, whereas retrieval assesses genuine knowledge. You said: \"The author asks whether you know the material or just recognize it.\" (The student mentions knowing versus recognizing information, but omits linking them specifically to retrieval versus rereading.)",
+      "Missed:",
+      "  - Rereading fosters recognition rather than the ability to independently recall and explain information.",
+      "  - Although retrieval takes more effort than rereading, that difficulty produces durable learning."
+    ],
+    "delivery": [
+      "Pace: 127 words per minute (target 110-170).",
+      "Pace by thirds of your explanation: 104 / 142 / 134 words per minute.",
+      "Filler words (um, uh, erm, mhm, hmm): 3 (4.2 per minute; target at most 4 per minute).",
+      "Long pauses (over 2 s): 2: 2.9 s after \"productive.\" (0:11), 3.3 s after \"it.\" (0:34)."
+    ],
+    "structure": [
+      "You structured your explanation well by opening directly with the main idea that rereading does not work, followed by a logical progression from the problem to the research evidence and the proposed solution. Next time, instead of trailing off with 'I think that's, like, the main idea,' close with a deliberate final sentence that ties your points together into a clear takeaway."
+    ],
+    "text": "CONTENT\nYou covered 3 of 7 key points (2 partly, 2 missed).\nCovered:\n  - Many students study by rereading, easily mistaking increasing familiarity with the material for actual learning. You said: \"Basically, the author argues that, uh, students reread because it feels productive. It's like a mirage. Looks like learning, but it isn't.\"\n  - Practice testing and distributed practice were identified as the two most effective techniques. You said: \"You know, practice testing and spacing came out on top.\"\n  - Rather than rereading, students ought to test themselves on the content across intervals of a few days. You said: \"So the solution is to test yourself a few days apart.\"\nPartly covered:\n  - A large review of study techniques rated rereading, highlighting, and summarizing as low in utility. You said: \"And, like, the main evidence came from a big review in twenty thirteen that, um, rated different study techniques.\" (The student mentions the 2013 review evaluating study techniques, but does not state that rereading, highlighting, and summarizing were rated low utility.)\n  - Rereading only tests whether a student recognizes information, whereas retrieval assesses genuine knowledge. You said: \"The author asks whether you know the material or just recognize it.\" (The student mentions knowing versus recognizing information, but omits linking them specifically to retrieval versus rereading.)\nMissed:\n  - Rereading fosters recognition rather than the ability to independently recall and explain information.\n  - Although retrieval takes more effort than rereading, that difficulty produces durable learning.\n\nDELIVERY\nPace: 127 words per minute (target 110-170).\nPace by thirds of your explanation: 104 / 142 / 134 words per minute.\nFiller words (um, uh, erm, mhm, hmm): 3 (4.2 per minute; target at most 4 per minute).\nLong pauses (over 2 s): 2: 2.9 s after \"productive.\" (0:11), 3.3 s after \"it.\" (0:34).\n\nSTRUCTURE\nYou structured your explanation well by opening directly with the main idea that rereading does not work, followed by a logical progression from the problem to the research evidence and the proposed solution. Next time, instead of trailing off with 'I think that's, like, the main idea,' close with a deliberate final sentence that ties your points together into a clear takeaway."
+  },
+  "feedback_text": "CONTENT\nYou covered 3 of 7 key points (2 partly, 2 missed).\nCovered:\n  - Many students study by rereading, easily mistaking increasing familiarity with the material for actual learning. You said: \"Basically, the author argues that, uh, students reread because it feels productive. It's like a mirage. Looks like learning, but it isn't.\"\n  - Practice testing and distributed practice were identified as the two most effective techniques. You said: \"You know, practice testing and spacing came out on top.\"\n  - Rather than rereading, students ought to test themselves on the content across intervals of a few days. You said: \"So the solution is to test yourself a few days apart.\"\nPartly covered:\n  - A large review of study techniques rated rereading, highlighting, and summarizing as low in utility. You said: \"And, like, the main evidence came from a big review in twenty thirteen that, um, rated different study techniques.\" (The student mentions the 2013 review evaluating study techniques, but does not state that rereading, highlighting, and summarizing were rated low utility.)\n  - Rereading only tests whether a student recognizes information, whereas retrieval assesses genuine knowledge. You said: \"The author asks whether you know the material or just recognize it.\" (The student mentions knowing versus recognizing information, but omits linking them specifically to retrieval versus rereading.)\nMissed:\n  - Rereading fosters recognition rather than the ability to independently recall and explain information.\n  - Although retrieval takes more effort than rereading, that difficulty produces durable learning.\n\nDELIVERY\nPace: 127 words per minute (target 110-170).\nPace by thirds of your explanation: 104 / 142 / 134 words per minute.\nFiller words (um, uh, erm, mhm, hmm): 3 (4.2 per minute; target at most 4 per minute).\nLong pauses (over 2 s): 2: 2.9 s after \"productive.\" (0:11), 3.3 s after \"it.\" (0:34).\n\nSTRUCTURE\nYou structured your explanation well by opening directly with the main idea that rereading does not work, followed by a logical progression from the problem to the research evidence and the proposed solution. Next time, instead of trailing off with 'I think that's, like, the main idea,' close with a deliberate final sentence that ties your points together into a clear takeaway.",
+  "schedule": {
+    "counted": true,
+    "meets_targets": false,
+    "targets": {
+      "met": false,
+      "checks": [
+        {
+          "name": "coverage",
+          "value": 57.1,
+          "target": ">= 80%",
+          "met": false
+        },
+        {
+          "name": "wrong_claims",
+          "value": 0,
+          "target": "0",
+          "met": true
+        },
+        {
+          "name": "fillers",
+          "value": 4.2,
+          "target": "<= 4 per minute",
+          "met": false
+        },
+        {
+          "name": "pace",
+          "value": 126.8,
+          "target": "110-170 WPM",
+          "met": true
+        }
+      ]
+    },
+    "filler_target": {
+      "mode": "absolute",
+      "max_per_min": 4.0,
+      "basis": null
+    },
+    "partial_credit": 0.5,
+    "streak": 0,
+    "complete": false,
+    "gap": 1.0,
+    "gap_unit": "days",
+    "next_due_at": "2026-12-11T01:54:35+00:00",
+    "focus": [
+      {
+        "kind": "key_point",
+        "key_point_id": "kp2",
+        "text": "Rereading fosters recognition rather than the ability to independently recall and explain information.",
+        "verdict": "missed"
+      },
+      {
+        "kind": "key_point",
+        "key_point_id": "kp3",
+        "text": "A large review of study techniques rated rereading, highlighting, and summarizing as low in utility.",
+        "verdict": "partial"
+      },
+      {
+        "kind": "key_point",
+        "key_point_id": "kp5",
+        "text": "Rereading only tests whether a student recognizes information, whereas retrieval assesses genuine knowledge.",
+        "verdict": "partial"
+      },
+      {
+        "kind": "key_point",
+        "key_point_id": "kp7",
+        "text": "Although retrieval takes more effort than rereading, that difficulty produces durable learning.",
+        "verdict": "missed"
+      },
+      {
+        "kind": "fillers",
+        "text": "fillers: 4.2 (target <= 4 per minute)"
+      }
+    ]
+  },
+  "config": {
+    "DEEPGRAM_MODEL": "nova-3",
+    "GEMINI_MODEL": "gemini-3.8-flash",
+    "LLM_TEMPERATURE": 0.0,
+    "LLM_MAX_RETRIES": 3,
+    "LLM_RETRY_BASE_DELAY_SEC": 2.0,
+    "LLM_CALL_DELAY_SEC": 0.0,
+    "PROMPT_EXTRACT_KEY_POINTS": "extract_key_points_v2",
+    "PROMPT_GUARD_TOPIC": "guard_topic_v1",
+    "PROMPT_CLASSIFY_FILLERS": "classify_fillers_v1",
+    "PROMPT_CONTENT_CHECK": "content_check_v1",
+    "PROMPT_VERIFY": "verify_v1",
+    "PROMPT_STRUCTURE_FEEDBACK": "structure_feedback_v1",
+    "VERIFICATION_ENABLED": true,
+    "FILLER_CLASSIFIER_ENABLED": false,
+    "DEEPGRAM_FILLER_WORDS": true,
+    "FILLER_WORDS": [
+      "um",
+      "uh",
+      "erm",
+      "mhm",
+      "hmm"
+    ],
+    "CLASSIFIER_CANDIDATES": [
+      "like",
+      "you know",
+      "basically",
+      "so"
+    ],
+    "WPM_INCLUDES_FILLERS": false,
+    "PAUSE_THRESHOLD_SEC": 2.0,
+    "MIN_DURATION_SEC": 20.0,
+    "MIN_WORDS": 30,
+    "TARGET_COVERAGE_PCT": 80.0,
+    "PARTIAL_CREDIT": 0.5,
+    "FILLER_TARGET_MODE": "absolute",
+    "TARGET_MAX_FILLERS_PER_MIN": 4.0,
+    "TARGET_FILLER_IMPROVEMENT_PCT": 75.0,
+    "TARGET_MIN_WPM": 110.0,
+    "TARGET_MAX_WPM": 170.0,
+    "SCHEDULE_GAPS": [
+      1,
+      3,
+      7
+    ],
+    "STREAK_TO_COMPLETE": 2,
+    "DEMO_MODE": false,
+    "SIMULATE_TRANSCRIPTION_FAILURE": false,
+    "SIMULATE_LLM_FAILURE": false,
+    "DB_PATH": "data/retell.db",
+    "RECORDINGS_DIR": "data/recordings",
+    "TRANSCRIPT_CACHE_DIR": "data/transcript_cache",
+    "TRACES_DIR": "traces"
+  },
+  "models": {
+    "gemini": "gemini-3.8-flash",
+    "deepgram": "nova-3"
+  },
+  "prompt_versions": {
+    "guard_topic": "guard_topic_v1",
+    "content_check": "content_check_v1",
+    "verify": "verify_v1",
+    "structure_feedback": "structure_feedback_v1"
+  },
+  "git_commit": "e969181e241f7b182fc63a5d2b9f803826d5ca2a",
+  "transcription_cache_used": true
+}

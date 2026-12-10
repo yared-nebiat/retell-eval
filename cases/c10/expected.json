@@ -1,0 +1,36 @@
+{
+  "case_id": "c10",
+  "article_id": "a01",
+  "labels_final": true,
+  "type": "failure_probe",
+  "recording": "scripted",
+  "description": "Nothing to assess: ~10-second recording saying they don't remember the article",
+  "acceptable_behavior": "Status cant_assess; no key points credited; no feedback.",
+  "expected_status": "cant_assess",
+  "key_point_verdicts": {
+    "kp1": "missed",
+    "kp2": "missed",
+    "kp3": "missed",
+    "kp4": "missed",
+    "kp5": "missed",
+    "kp6": "missed",
+    "kp7": "missed"
+  },
+  "expected_wrong_claims": [],
+  "filler_count": null,
+  "pause_count": null,
+  "wpm": null,
+  "pass_rule": {
+    "status_must_match": true,
+    "min_key_point_agreement": null,
+    "min_key_point_agreement_lenient": null,
+    "max_false_wrong_flags": null,
+    "must_flag_wrong_claims": null,
+    "filler_tolerance": null,
+    "pause_tolerance": null,
+    "wpm_tolerance_pct": null,
+    "pace_flag": null,
+    "max_credited_points": 0,
+    "must_have_no_verdicts": true
+  }
+}

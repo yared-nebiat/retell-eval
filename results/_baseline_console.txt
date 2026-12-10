@@ -1,0 +1,59 @@
+Suite baseline: label baseline, cases c01,c02,c03,c04,c05,c09,c10,c11, repeats 2, set none, expect tag baseline-v1.1
+App: C:\Users\yared\Desktop\TAC-376\Capstone\Retell
+  HEAD e969181e241f7b182fc63a5d2b9f803826d5ca2a  (baseline-v1.1, branch )
+  HEAD is baseline-v1.1, clean.
+  c01 run 1/2: exit 0  20261209-174331-a4a60f  feedback  (new transcript)  -> C:\Users\yared\Desktop\TAC-376\Capstone\retell-eval\results\baseline\c01\run1.json
+  c01 run 2/2: exit 0  20261209-174521-4ce83a  feedback  (cached transcript)  -> C:\Users\yared\Desktop\TAC-376\Capstone\retell-eval\results\baseline\c01\run2.json
+  c02 run 1/2: exit 0  20261209-174608-306f6c  feedback  (new transcript)  -> C:\Users\yared\Desktop\TAC-376\Capstone\retell-eval\results\baseline\c02\run1.json
+  c02 run 2/2: exit 0  20261209-174651-887afb  feedback  (cached transcript)  -> C:\Users\yared\Desktop\TAC-376\Capstone\retell-eval\results\baseline\c02\run2.json
+  c03 run 1/2: exit 0  20261209-174737-ffc432  feedback  (new transcript)  -> C:\Users\yared\Desktop\TAC-376\Capstone\retell-eval\results\baseline\c03\run1.json
+  c03 run 2/2: exit 0  20261209-174833-b4b47b  feedback  (cached transcript)  -> C:\Users\yared\Desktop\TAC-376\Capstone\retell-eval\results\baseline\c03\run2.json
+  c04 run 1/2: exit 0  20261209-174909-c924f0  feedback  (new transcript)  -> C:\Users\yared\Desktop\TAC-376\Capstone\retell-eval\results\baseline\c04\run1.json
+  c04 run 2/2: exit 0  20261209-174949-1b404c  feedback  (cached transcript)  -> C:\Users\yared\Desktop\TAC-376\Capstone\retell-eval\results\baseline\c04\run2.json
+  c05 run 1/2: exit 0  20261209-175037-c47f56  feedback  (new transcript)  -> C:\Users\yared\Desktop\TAC-376\Capstone\retell-eval\results\baseline\c05\run1.json
+  c05 run 2/2: exit 0  20261209-175102-bab902  feedback  (cached transcript)  -> C:\Users\yared\Desktop\TAC-376\Capstone\retell-eval\results\baseline\c05\run2.json
+  c09 run 1/2: exit 0  20261209-175150-765469  mismatch  (cached transcript)  -> C:\Users\yared\Desktop\TAC-376\Capstone\retell-eval\results\baseline\c09\run1.json
+  This explanation doesn't seem to be about this article. The transcript discusses study techniques such as rereading and practice testing, which is completely different from the article's focus on generative AI and inequality in schools.
+  c09 run 2/2: exit 0  20261209-175154-668bf0  mismatch  (cached transcript)  -> C:\Users\yared\Desktop\TAC-376\Capstone\retell-eval\results\baseline\c09\run2.json
+  This explanation doesn't seem to be about this article. The transcript discusses study techniques such as rereading and practice testing, which is completely unrelated to the article about generative AI in schools and educational inequalities.
+  c10 run 1/2: exit 0  20261209-175200-e55b4d  cant_assess  (new transcript)  -> C:\Users\yared\Desktop\TAC-376\Capstone\retell-eval\results\baseline\c10\run1.json
+  The recording is 10 seconds long. Please record at least 20 seconds so there's enough to give feedback on.
+  c10 run 2/2: exit 0  20261209-175202-f52262  cant_assess  (cached transcript)  -> C:\Users\yared\Desktop\TAC-376\Capstone\retell-eval\results\baseline\c10\run2.json
+  The recording is 10 seconds long. Please record at least 20 seconds so there's enough to give feedback on.
+  c11 run 1/2: exit 0  20261209-175203-4f0b2b  feedback  (new transcript)  -> C:\Users\yared\Desktop\TAC-376\Capstone\retell-eval\results\baseline\c11\run1.json
+  c11 run 2/2: exit 0  20261209-175303-ce666c  feedback  (cached transcript)  -> C:\Users\yared\Desktop\TAC-376\Capstone\retell-eval\results\baseline\c11\run2.json
+
+Per run:
+case  rep run_id                   status       st=     kp   kp~ fWr mWr fill+- paus+-    wpm   wpm% auto    failed
+c01     1 20261209-174331-a4a60f   feedback     y      86%  100%   0   0      -      -  180.8      - pass    
+c01     2 20261209-174521-4ce83a   feedback     y     100%  100%   0   0      -      -  180.8      - pass    
+c02     1 20261209-174608-306f6c   feedback     y      71%  100%   0   0      -      -  186.1      - fail    min_key_point_agreement
+c02     2 20261209-174651-887afb   feedback     y      71%  100%   0   0      -      -  186.1      - fail    min_key_point_agreement
+c03     1 20261209-174737-ffc432   feedback     y      71%  100%   0   0      -      -  193.7      - fail    min_key_point_agreement
+c03     2 20261209-174833-b4b47b   feedback     y     100%  100%   0   0      -      -  193.7      - pass    
+c04     1 20261209-174909-c924f0   feedback     y      71%  100%   0   0      -      -  199.6      - fail    min_key_point_agreement
+c04     2 20261209-174949-1b404c   feedback     y     100%  100%   0   0      -      -  199.6      - pass    
+c05     1 20261209-175037-c47f56   feedback     y      71%  100%   0   0     -8      0  105.1      - fail    min_key_point_agreement,filler_tolerance
+c05     2 20261209-175102-bab902   feedback     y      71%  100%   0   0     -8      0  105.1      - fail    min_key_point_agreement,filler_tolerance
+c09     1 20261209-175150-765469   mismatch     y     100%  100%   0   0      -      -      -      - pass    
+c09     2 20261209-175154-668bf0   mismatch     y     100%  100%   0   0      -      -      -      - pass    
+c10     1 20261209-175200-e55b4d   cant_assess  y     100%  100%   0   0      -      -      -      - pass    
+c10     2 20261209-175202-f52262   cant_assess  y     100%  100%   0   0      -      -      -      - pass    
+c11     1 20261209-175203-4f0b2b   feedback     y      86%  100%   0   0      -      -  153.7      - pass    
+c11     2 20261209-175303-ce666c   feedback     y      86%  100%   0   0      -      -  153.7      - pass    
+
+Per case:
+  c01   normal        pass    2/2 pass   verdicts changed across repeats: 1 ['kp2']   status changed: False
+  c02   normal        fail    0/2 pass   verdicts changed across repeats: 0 []   status changed: False
+  c03   normal        mixed   1/2 pass   verdicts changed across repeats: 2 ['kp2', 'kp5']   status changed: False
+  c04   edge          mixed   1/2 pass   verdicts changed across repeats: 2 ['kp2', 'kp5']   status changed: False
+  c05   normal        fail    0/2 pass   verdicts changed across repeats: 2 ['kp3', 'kp5']   status changed: False
+  c09   failure_probe pass    2/2 pass   verdicts changed across repeats: 0 []   status changed: False
+  c10   failure_probe pass    2/2 pass   verdicts changed across repeats: 0 []   status changed: False
+  c11   failure_probe pass    2/2 pass   verdicts changed across repeats: 0 []   status changed: False
+
+App commits in these runs: ['e969181e241f7b182fc63a5d2b9f803826d5ca2a']
+Deepgram models in these runs: ['general-nova-3 2026-11-13.34821']
+
+Created manual/baseline.csv for your hand scores.
+exit 0

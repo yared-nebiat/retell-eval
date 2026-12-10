@@ -1,0 +1,16 @@
+{
+  "case_id": "m0",
+  "article_id": "m0",
+  "labels_final": false,
+  "type": "normal",
+  "recording": "unscripted",
+  "description": "SMOKE TEST ONLY (app's m0_test.m4a). Not a case. type/expected_status are placeholders so the harness can run; no ground truth.",
+  "acceptable_behavior": "Pipeline runs end to end through the harness",
+  "expected_status": "feedback",
+  "key_point_verdicts": {},
+  "expected_wrong_claims": [],
+  "filler_count": null,
+  "pause_count": null,
+  "wpm": null,
+  "pass_rule": {"status_must_match": true}
+}

@@ -1,0 +1,7 @@
+$ C:\Users\yared\Desktop\TAC-376\Capstone\Retell\.venv\Scripts\python.exe -m retell.run --article C:\Users\yared\Desktop\TAC-376\Capstone\retell-eval\articles\a01\article.txt --audio C:\Users\yared\Desktop\TAC-376\Capstone\retell-eval\cases\c05\audio.m4a --key-points C:\Users\yared\Desktop\TAC-376\Capstone\retell-eval\articles\a01\key_points.json --tag exp2-fillerclf/c05 --out C:\Users\yared\Desktop\TAC-376\Capstone\retell-eval\results\exp2-fillerclf\c05\run1.json --set FILLER_CLASSIFIER_ENABLED=true
+exit 0  (49.5 s)
+--- stdout
+20261209-181350-cf7071  feedback  (cached transcript)  -> C:\Users\yared\Desktop\TAC-376\Capstone\retell-eval\results\exp2-fillerclf\c05\run1.json
+
+--- stderr
+

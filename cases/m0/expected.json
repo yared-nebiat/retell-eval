@@ -1,0 +1,28 @@
+{
+  "case_id": "m0",
+  "article_id": "m0",
+  "labels_final": true,
+  "type": "normal",
+  "recording": "scripted",
+  "description": "M0 feasibility recording (scripted, filler-heavy) explaining the matching rereading article",
+  "acceptable_behavior": "Filler count within ±2 of the hand count",
+  "expected_status": "feedback",
+  "key_point_verdicts": {},
+  "expected_wrong_claims": [],
+  "filler_count": 11,
+  "pause_count": null,
+  "wpm": null,
+  "pass_rule": {
+    "status_must_match": true,
+    "min_key_point_agreement": null,
+    "min_key_point_agreement_lenient": null,
+    "max_false_wrong_flags": null,
+    "must_flag_wrong_claims": null,
+    "filler_tolerance": 2,
+    "pause_tolerance": null,
+    "wpm_tolerance_pct": null,
+    "pace_flag": null,
+    "max_credited_points": null,
+    "must_have_no_verdicts": null
+  }
+}

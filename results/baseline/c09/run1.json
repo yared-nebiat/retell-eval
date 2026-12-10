@@ -1,0 +1,83 @@
+{
+  "run_id": "20261209-175150-765469",
+  "status": "mismatch",
+  "message": "This explanation doesn't seem to be about this article. The transcript discusses study techniques such as rereading and practice testing, which is completely different from the article's focus on generative AI and inequality in schools.",
+  "reading_id": null,
+  "attempt_number": null,
+  "tag": "baseline/c09",
+  "key_point_version": "933081a13499",
+  "transcript": "Um, so this article was about why rereading doesn't really work. Basically, the author argues that, uh, students reread because it feels productive. It's like a mirage. Looks like learning, but it isn't. And, like, the main evidence came from a big review in twenty thirteen that, um, rated different study techniques. You know, practice testing and spacing came out on top. The author asks whether you know the material or just recognize it. So the solution is to test yourself a few days apart. I think that's, like, the main idea. You know?",
+  "key_point_verdicts": [],
+  "wrong_claims": [],
+  "delivery_metrics": null,
+  "structure_note": null,
+  "feedback": null,
+  "feedback_text": null,
+  "schedule": null,
+  "config": {
+    "DEEPGRAM_MODEL": "nova-3",
+    "GEMINI_MODEL": "gemini-3.8-flash",
+    "LLM_TEMPERATURE": 0.0,
+    "LLM_MAX_RETRIES": 3,
+    "LLM_RETRY_BASE_DELAY_SEC": 2.0,
+    "LLM_CALL_DELAY_SEC": 0.0,
+    "PROMPT_EXTRACT_KEY_POINTS": "extract_key_points_v2",
+    "PROMPT_GUARD_TOPIC": "guard_topic_v1",
+    "PROMPT_CLASSIFY_FILLERS": "classify_fillers_v1",
+    "PROMPT_CONTENT_CHECK": "content_check_v1",
+    "PROMPT_VERIFY": "verify_v1",
+    "PROMPT_STRUCTURE_FEEDBACK": "structure_feedback_v1",
+    "VERIFICATION_ENABLED": true,
+    "FILLER_CLASSIFIER_ENABLED": false,
+    "DEEPGRAM_FILLER_WORDS": true,
+    "FILLER_WORDS": [
+      "um",
+      "uh",
+      "erm",
+      "mhm",
+      "hmm"
+    ],
+    "CLASSIFIER_CANDIDATES": [
+      "like",
+      "you know",
+      "basically",
+      "so"
+    ],
+    "WPM_INCLUDES_FILLERS": false,
+    "PAUSE_THRESHOLD_SEC": 2.0,
+    "MIN_DURATION_SEC": 20.0,
+    "MIN_WORDS": 30,
+    "TARGET_COVERAGE_PCT": 80.0,
+    "PARTIAL_CREDIT": 0.5,
+    "FILLER_TARGET_MODE": "absolute",
+    "TARGET_MAX_FILLERS_PER_MIN": 4.0,
+    "TARGET_FILLER_IMPROVEMENT_PCT": 75.0,
+    "TARGET_MIN_WPM": 110.0,
+    "TARGET_MAX_WPM": 170.0,
+    "SCHEDULE_GAPS": [
+      1,
+      3,
+      7
+    ],
+    "STREAK_TO_COMPLETE": 2,
+    "DEMO_MODE": false,
+    "SIMULATE_TRANSCRIPTION_FAILURE": false,
+    "SIMULATE_LLM_FAILURE": false,
+    "DB_PATH": "data/retell.db",
+    "RECORDINGS_DIR": "data/recordings",
+    "TRANSCRIPT_CACHE_DIR": "data/transcript_cache",
+    "TRACES_DIR": "traces"
+  },
+  "models": {
+    "gemini": "gemini-3.8-flash",
+    "deepgram": "nova-3"
+  },
+  "prompt_versions": {
+    "guard_topic": "guard_topic_v1",
+    "content_check": "content_check_v1",
+    "verify": "verify_v1",
+    "structure_feedback": "structure_feedback_v1"
+  },
+  "git_commit": "e969181e241f7b182fc63a5d2b9f803826d5ca2a",
+  "transcription_cache_used": true
+}

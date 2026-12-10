@@ -1,0 +1,42 @@
+{
+  "run_id": "20261207-034108-27d239",
+  "key_point_version": "3cfb2d8ed9bc",
+  "key_points": [
+    {
+      "id": "kp1",
+      "text": "Many students study by rereading, easily mistaking increasing familiarity with the material for actual learning.",
+      "quote": "Most students prepare for exams by rereading their notes and textbooks. It feels productive: each pass through the material feels smoother and more familiar, and that familiarity is easy to mistake for learning."
+    },
+    {
+      "id": "kp2",
+      "text": "Rereading fosters recognition rather than the ability to independently recall and explain information.",
+      "quote": "Rereading builds recognition, the sense that you have seen something before, but not the ability to recall and explain it on your own."
+    },
+    {
+      "id": "kp3",
+      "text": "A large review of study techniques rated rereading, highlighting, and summarizing as low in utility.",
+      "quote": "Rereading, highlighting, and summarizing were rated as low utility."
+    },
+    {
+      "id": "kp4",
+      "text": "Practice testing and distributed practice were identified as the two most effective techniques.",
+      "quote": "Two techniques came out on top: practice testing, which means retrieving information from memory, and distributed practice, which means spreading study sessions out over time."
+    },
+    {
+      "id": "kp5",
+      "text": "Rereading only tests whether a student recognizes information, whereas retrieval assesses genuine knowledge.",
+      "quote": "The author points out the key difference: rereading tests whether you recognize the material, while retrieval tests whether you actually know it."
+    },
+    {
+      "id": "kp6",
+      "text": "Rather than rereading, students ought to test themselves on the content across intervals of a few days.",
+      "quote": "Instead of rereading, students should test themselves on the material, and repeat that self-testing a few days apart."
+    },
+    {
+      "id": "kp7",
+      "text": "Although retrieval takes more effort than rereading, that difficulty produces durable learning.",
+      "quote": "Each retrieval attempt is harder than rereading, but that effort is what makes the learning last."
+    }
+  ],
+  "warnings": []
+}

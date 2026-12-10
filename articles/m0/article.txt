@@ -1,0 +1,9 @@
+Why Rereading Doesn't Work, and What to Do Instead
+
+Most students prepare for exams by rereading their notes and textbooks. It feels productive: each pass through the material feels smoother and more familiar, and that familiarity is easy to mistake for learning. The author argues that this feeling is an illusion. Rereading builds recognition, the sense that you have seen something before, but not the ability to recall and explain it on your own.
+
+The main evidence comes from a large review published in 2013, which rated ten common study techniques by how well they work across different learners and subjects. Rereading, highlighting, and summarizing were rated as low utility. Two techniques came out on top: practice testing, which means retrieving information from memory, and distributed practice, which means spreading study sessions out over time.
+
+The author points out the key difference: rereading tests whether you recognize the material, while retrieval tests whether you actually know it. A student can recognize every page of a chapter and still be unable to explain it.
+
+The author's proposed solution is simple. Instead of rereading, students should test themselves on the material, and repeat that self-testing a few days apart. Each retrieval attempt is harder than rereading, but that effort is what makes the learning last.

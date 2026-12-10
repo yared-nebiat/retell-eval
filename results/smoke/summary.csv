@@ -1,0 +1,2 @@
+label,case_id,type,repeat,run_id,status,expected_status,status_match,kp_agreement,kp_agreement_lenient,kp_disagreements,false_wrong_flags,missed_wrong_claims,filler_count,filler_error,pause_count,pause_error,wpm,wpm_error_pct,pace_flag,credited_points,kp_verdicts_changed_across_repeats,status_changed_across_repeats,auto_pass,failed_checks,transcription_cache_used,deepgram_model,git_commit,flags
+smoke,m0,normal,1,20261208-150123-044108,feedback,feedback,True,,,,0,0,3,,2,,126.8,,ok,5,,,pass,,True,general-nova-3 2026-11-13.34821,13f7cbe55441c71cd5bb62e72fd61752d2b2e4de,

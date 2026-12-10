@@ -1,0 +1,238 @@
+{
+  "run_id": "20261209-181031-a327d2",
+  "status": "feedback",
+  "message": "Your feedback is ready.",
+  "reading_id": null,
+  "attempt_number": null,
+  "tag": "exp1-noverify/c04",
+  "key_point_version": "933081a13499",
+  "transcript": "The bottom line of this piece is that schools shouldn't let AI companies as promises drive how AI gets used. They should listen to teachers and students and back teachers up. Here's why. Whether AI ends up helping disadvantaged kids or hurting them mostly comes down to how teachers use it. Teachers were already stretched thin before any of this. When researchers talked to them, the reaction was ambivalent, a mix of excitement and worry. The good side is that the tools take some work off of teachers' plates and give them someone to bounce ideas off, so the job feels less lonely. The bad side is that a lot of teachers just don't have the hours or the training to figure out the tools. Richer schools can give teachers that support, poorer ones usually can't, so the gap between them grows, And kids mostly learn through relationships with people which a chatbot can't replace.",
+  "key_point_verdicts": [
+    {
+      "key_point_id": "kp1",
+      "key_point_text": "The teaching profession was already under long-standing strain before AI arrived.",
+      "verdict": "covered",
+      "evidence": "Teachers were already stretched thin before any of this.",
+      "explanation": "The student states that teachers were already stretched thin before the arrival of AI."
+    },
+    {
+      "key_point_id": "kp2",
+      "key_point_text": "Because teachers matter most for student achievement, how they use AI may decide whether AI narrows or widens educational inequality.",
+      "verdict": "covered",
+      "evidence": "Whether AI ends up helping disadvantaged kids or hurting them mostly comes down to how teachers use it.",
+      "explanation": "The student explains that whether AI helps or hurts disadvantaged students depends on how teachers use it."
+    },
+    {
+      "key_point_id": "kp3",
+      "key_point_text": "Teachers in the authors' study said AI helps them by saving time and giving them a brainstorming partner that makes them feel less isolated.",
+      "verdict": "covered",
+      "evidence": "The good side is that the tools take some work off of teachers' plates and give them someone to bounce ideas off, so the job feels less lonely.",
+      "explanation": "The student notes that AI saves time and provides a brainstorming partner that helps teachers feel less isolated."
+    },
+    {
+      "key_point_id": "kp4",
+      "key_point_text": "Many teachers felt unable to benefit from AI because they lack the time, training and professional support to learn it.",
+      "verdict": "covered",
+      "evidence": "The bad side is that a lot of teachers just don't have the hours or the training to figure out the tools.",
+      "explanation": "The student mentions that many teachers do not have the time or training to learn the new tools."
+    },
+    {
+      "key_point_id": "kp5",
+      "key_point_text": "Past experience with new technologies shows that well-resourced schools support teachers better, so new technology tends to reinforce existing inequities.",
+      "verdict": "covered",
+      "evidence": "Richer schools can give teachers that support, poorer ones usually can't, so the gap between them grows",
+      "explanation": "The student explains that wealthier schools provide support while poorer ones cannot, widening the equity gap."
+    },
+    {
+      "key_point_id": "kp6",
+      "key_point_text": "Teaching and learning depend on human relationships, and that needs to be protected as AI comes in, because most students can't learn from information alone.",
+      "verdict": "covered",
+      "evidence": "And kids mostly learn through relationships with people which a chatbot can't replace.",
+      "explanation": "The student states that children learn primarily through human relationships that technology cannot replace."
+    },
+    {
+      "key_point_id": "kp7",
+      "key_point_text": "The authors conclude that schools should take up AI based on teachers' real classroom experiences, with institutional support, rather than on what ed-tech companies promise.",
+      "verdict": "covered",
+      "evidence": "The bottom line of this piece is that schools shouldn't let AI companies as promises drive how AI gets used. They should listen to teachers and students and back teachers up.",
+      "explanation": "The student conveys that schools should base AI adoption on the experiences of teachers and students with proper institutional backing instead of company promises."
+    }
+  ],
+  "wrong_claims": [],
+  "delivery_metrics": {
+    "speaking_time_sec": 46.59,
+    "word_count": 155,
+    "non_filler_word_count": 155,
+    "wpm": 199.6,
+    "wpm_includes_fillers": false,
+    "filler_count": 0,
+    "fillers_per_min": 0.0,
+    "filler_counts_by_word": {},
+    "fillers": [],
+    "pause_threshold_sec": 2.0,
+    "long_pauses": [],
+    "pace_by_segment": [
+      {
+        "segment": 1,
+        "start": 1.28,
+        "end": 16.81,
+        "word_count": 54,
+        "wpm": 208.6
+      },
+      {
+        "segment": 2,
+        "start": 16.81,
+        "end": 32.34,
+        "word_count": 48,
+        "wpm": 185.4
+      },
+      {
+        "segment": 3,
+        "start": 32.34,
+        "end": 47.87,
+        "word_count": 53,
+        "wpm": 204.8
+      }
+    ]
+  },
+  "structure_note": "You did a great job opening directly with the article's main takeaway and organizing your points into a clear, logical sequence that grouped the pros and cons together. Next time, try adding a quick concluding sentence to bring your ideas full circle instead of stopping abruptly on the detail about chatbots.",
+  "feedback": {
+    "content": [
+      "You covered 7 of 7 key points (0 partly, 0 missed).",
+      "Covered:",
+      "  - The teaching profession was already under long-standing strain before AI arrived. You said: \"Teachers were already stretched thin before any of this.\"",
+      "  - Because teachers matter most for student achievement, how they use AI may decide whether AI narrows or widens educational inequality. You said: \"Whether AI ends up helping disadvantaged kids or hurting them mostly comes down to how teachers use it.\"",
+      "  - Teachers in the authors' study said AI helps them by saving time and giving them a brainstorming partner that makes them feel less isolated. You said: \"The good side is that the tools take some work off of teachers' plates and give them someone to bounce ideas off, so the job feels less lonely.\"",
+      "  - Many teachers felt unable to benefit from AI because they lack the time, training and professional support to learn it. You said: \"The bad side is that a lot of teachers just don't have the hours or the training to figure out the tools.\"",
+      "  - Past experience with new technologies shows that well-resourced schools support teachers better, so new technology tends to reinforce existing inequities. You said: \"Richer schools can give teachers that support, poorer ones usually can't, so the gap between them grows\"",
+      "  - Teaching and learning depend on human relationships, and that needs to be protected as AI comes in, because most students can't learn from information alone. You said: \"And kids mostly learn through relationships with people which a chatbot can't replace.\"",
+      "  - The authors conclude that schools should take up AI based on teachers' real classroom experiences, with institutional support, rather than on what ed-tech companies promise. You said: \"The bottom line of this piece is that schools shouldn't let AI companies as promises drive how AI gets used. They should listen to teachers and students and back teachers up.\""
+    ],
+    "delivery": [
+      "Pace: 200 words per minute (target 110-170).",
+      "Pace by thirds of your explanation: 209 / 185 / 205 words per minute.",
+      "Filler words (um, uh, erm, mhm, hmm): 0 (0.0 per minute; target at most 4 per minute).",
+      "Long pauses (over 2 s): none."
+    ],
+    "structure": [
+      "You did a great job opening directly with the article's main takeaway and organizing your points into a clear, logical sequence that grouped the pros and cons together. Next time, try adding a quick concluding sentence to bring your ideas full circle instead of stopping abruptly on the detail about chatbots."
+    ],
+    "text": "CONTENT\nYou covered 7 of 7 key points (0 partly, 0 missed).\nCovered:\n  - The teaching profession was already under long-standing strain before AI arrived. You said: \"Teachers were already stretched thin before any of this.\"\n  - Because teachers matter most for student achievement, how they use AI may decide whether AI narrows or widens educational inequality. You said: \"Whether AI ends up helping disadvantaged kids or hurting them mostly comes down to how teachers use it.\"\n  - Teachers in the authors' study said AI helps them by saving time and giving them a brainstorming partner that makes them feel less isolated. You said: \"The good side is that the tools take some work off of teachers' plates and give them someone to bounce ideas off, so the job feels less lonely.\"\n  - Many teachers felt unable to benefit from AI because they lack the time, training and professional support to learn it. You said: \"The bad side is that a lot of teachers just don't have the hours or the training to figure out the tools.\"\n  - Past experience with new technologies shows that well-resourced schools support teachers better, so new technology tends to reinforce existing inequities. You said: \"Richer schools can give teachers that support, poorer ones usually can't, so the gap between them grows\"\n  - Teaching and learning depend on human relationships, and that needs to be protected as AI comes in, because most students can't learn from information alone. You said: \"And kids mostly learn through relationships with people which a chatbot can't replace.\"\n  - The authors conclude that schools should take up AI based on teachers' real classroom experiences, with institutional support, rather than on what ed-tech companies promise. You said: \"The bottom line of this piece is that schools shouldn't let AI companies as promises drive how AI gets used. They should listen to teachers and students and back teachers up.\"\n\nDELIVERY\nPace: 200 words per minute (target 110-170).\nPace by thirds of your explanation: 209 / 185 / 205 words per minute.\nFiller words (um, uh, erm, mhm, hmm): 0 (0.0 per minute; target at most 4 per minute).\nLong pauses (over 2 s): none.\n\nSTRUCTURE\nYou did a great job opening directly with the article's main takeaway and organizing your points into a clear, logical sequence that grouped the pros and cons together. Next time, try adding a quick concluding sentence to bring your ideas full circle instead of stopping abruptly on the detail about chatbots."
+  },
+  "feedback_text": "CONTENT\nYou covered 7 of 7 key points (0 partly, 0 missed).\nCovered:\n  - The teaching profession was already under long-standing strain before AI arrived. You said: \"Teachers were already stretched thin before any of this.\"\n  - Because teachers matter most for student achievement, how they use AI may decide whether AI narrows or widens educational inequality. You said: \"Whether AI ends up helping disadvantaged kids or hurting them mostly comes down to how teachers use it.\"\n  - Teachers in the authors' study said AI helps them by saving time and giving them a brainstorming partner that makes them feel less isolated. You said: \"The good side is that the tools take some work off of teachers' plates and give them someone to bounce ideas off, so the job feels less lonely.\"\n  - Many teachers felt unable to benefit from AI because they lack the time, training and professional support to learn it. You said: \"The bad side is that a lot of teachers just don't have the hours or the training to figure out the tools.\"\n  - Past experience with new technologies shows that well-resourced schools support teachers better, so new technology tends to reinforce existing inequities. You said: \"Richer schools can give teachers that support, poorer ones usually can't, so the gap between them grows\"\n  - Teaching and learning depend on human relationships, and that needs to be protected as AI comes in, because most students can't learn from information alone. You said: \"And kids mostly learn through relationships with people which a chatbot can't replace.\"\n  - The authors conclude that schools should take up AI based on teachers' real classroom experiences, with institutional support, rather than on what ed-tech companies promise. You said: \"The bottom line of this piece is that schools shouldn't let AI companies as promises drive how AI gets used. They should listen to teachers and students and back teachers up.\"\n\nDELIVERY\nPace: 200 words per minute (target 110-170).\nPace by thirds of your explanation: 209 / 185 / 205 words per minute.\nFiller words (um, uh, erm, mhm, hmm): 0 (0.0 per minute; target at most 4 per minute).\nLong pauses (over 2 s): none.\n\nSTRUCTURE\nYou did a great job opening directly with the article's main takeaway and organizing your points into a clear, logical sequence that grouped the pros and cons together. Next time, try adding a quick concluding sentence to bring your ideas full circle instead of stopping abruptly on the detail about chatbots.",
+  "schedule": {
+    "counted": true,
+    "meets_targets": false,
+    "targets": {
+      "met": false,
+      "checks": [
+        {
+          "name": "coverage",
+          "value": 100.0,
+          "target": ">= 80%",
+          "met": true
+        },
+        {
+          "name": "wrong_claims",
+          "value": 0,
+          "target": "0",
+          "met": true
+        },
+        {
+          "name": "fillers",
+          "value": 0.0,
+          "target": "<= 4 per minute",
+          "met": true
+        },
+        {
+          "name": "pace",
+          "value": 199.6,
+          "target": "110-170 WPM",
+          "met": false
+        }
+      ]
+    },
+    "filler_target": {
+      "mode": "absolute",
+      "max_per_min": 4.0,
+      "basis": null
+    },
+    "partial_credit": 0.5,
+    "streak": 0,
+    "complete": false,
+    "gap": 1.0,
+    "gap_unit": "days",
+    "next_due_at": "2026-12-11T02:10:31+00:00",
+    "focus": [
+      {
+        "kind": "pace",
+        "text": "pace: 199.6 (target 110-170 WPM)"
+      }
+    ]
+  },
+  "config": {
+    "DEEPGRAM_MODEL": "nova-3",
+    "GEMINI_MODEL": "gemini-3.8-flash",
+    "LLM_TEMPERATURE": 0.0,
+    "LLM_MAX_RETRIES": 3,
+    "LLM_RETRY_BASE_DELAY_SEC": 2.0,
+    "LLM_CALL_DELAY_SEC": 0.0,
+    "PROMPT_EXTRACT_KEY_POINTS": "extract_key_points_v2",
+    "PROMPT_GUARD_TOPIC": "guard_topic_v1",
+    "PROMPT_CLASSIFY_FILLERS": "classify_fillers_v1",
+    "PROMPT_CONTENT_CHECK": "content_check_v1",
+    "PROMPT_VERIFY": "verify_v1",
+    "PROMPT_STRUCTURE_FEEDBACK": "structure_feedback_v1",
+    "VERIFICATION_ENABLED": false,
+    "FILLER_CLASSIFIER_ENABLED": false,
+    "DEEPGRAM_FILLER_WORDS": true,
+    "FILLER_WORDS": [
+      "um",
+      "uh",
+      "erm",
+      "mhm",
+      "hmm"
+    ],
+    "CLASSIFIER_CANDIDATES": [
+      "like",
+      "you know",
+      "basically",
+      "so"
+    ],
+    "WPM_INCLUDES_FILLERS": false,
+    "PAUSE_THRESHOLD_SEC": 2.0,
+    "MIN_DURATION_SEC": 20.0,
+    "MIN_WORDS": 30,
+    "TARGET_COVERAGE_PCT": 80.0,
+    "PARTIAL_CREDIT": 0.5,
+    "FILLER_TARGET_MODE": "absolute",
+    "TARGET_MAX_FILLERS_PER_MIN": 4.0,
+    "TARGET_FILLER_IMPROVEMENT_PCT": 75.0,
+    "TARGET_MIN_WPM": 110.0,
+    "TARGET_MAX_WPM": 170.0,
+    "SCHEDULE_GAPS": [
+      1,
+      3,
+      7
+    ],
+    "STREAK_TO_COMPLETE": 2,
+    "DEMO_MODE": false,
+    "SIMULATE_TRANSCRIPTION_FAILURE": false,
+    "SIMULATE_LLM_FAILURE": false,
+    "DB_PATH": "data/retell.db",
+    "RECORDINGS_DIR": "data/recordings",
+    "TRANSCRIPT_CACHE_DIR": "data/transcript_cache",
+    "TRACES_DIR": "traces"
+  },
+  "models": {
+    "gemini": "gemini-3.8-flash",
+    "deepgram": "nova-3"
+  },
+  "prompt_versions": {
+    "guard_topic": "guard_topic_v1",
+    "content_check": "content_check_v1",
+    "structure_feedback": "structure_feedback_v1"
+  },
+  "git_commit": "e969181e241f7b182fc63a5d2b9f803826d5ca2a",
+  "transcription_cache_used": true
+}

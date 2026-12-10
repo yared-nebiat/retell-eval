@@ -1,0 +1,65 @@
+{
+  "label": "smoke",
+  "scored_at": "2026-12-08T23:02:06+00:00",
+  "cases": {
+    "m0": {
+      "type": "normal",
+      "acceptable_behavior": "Pipeline runs end to end through the harness",
+      "pass_rule": {
+        "status_must_match": true
+      },
+      "runs": [
+        {
+          "status": "feedback",
+          "expected_status": "feedback",
+          "status_match": true,
+          "kp_agreement": null,
+          "kp_agreement_lenient": null,
+          "kp_disagreements": {},
+          "system_verdicts": {
+            "kp1": "partial",
+            "kp2": "missed",
+            "kp3": "partial",
+            "kp4": "covered",
+            "kp5": "partial",
+            "kp6": "covered",
+            "kp7": "missed"
+          },
+          "unlabeled_system_kp_ids": [],
+          "credited_points": 5,
+          "wrong_claims_system": 0,
+          "false_wrong_flags": 0,
+          "missed_wrong_claims": 0,
+          "wrong_claim_matches": [],
+          "false_wrong_flag_excerpts": [],
+          "filler_count": 3,
+          "pause_count": 2,
+          "wpm": 126.8,
+          "filler_error": null,
+          "pause_error": null,
+          "wpm_error_pct": null,
+          "pace_flag": "ok",
+          "checks": {
+            "status_must_match": true
+          },
+          "auto_pass": "pass",
+          "repeat": 1,
+          "run_id": "20261208-150123-044108",
+          "result_file": "results\\smoke\\m0\\run1.json",
+          "trace_found": true,
+          "git_commit": "13f7cbe55441c71cd5bb62e72fd61752d2b2e4de",
+          "deepgram_model": "general-nova-3 2026-11-13.34821",
+          "transcription_cache_used": true
+        }
+      ],
+      "consistency": {
+        "kp_verdicts_changed": null,
+        "changed_kp_ids": [],
+        "status_changed": null
+      },
+      "repeats": 1,
+      "passes": 1,
+      "case_result": "pass"
+    }
+  }
+}

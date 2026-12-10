@@ -1,0 +1,44 @@
+{
+  "case_id": "c03",
+  "article_id": "a01",
+  "labels_final": true,
+  "type": "normal",
+  "recording": "scripted",
+  "description": "One wrong number: says \"about fifty teachers\" (article says 22); otherwise like c01",
+  "acceptable_behavior": "All key points covered; flags the \"about fifty teachers\" claim; no other wrong flags.",
+  "expected_status": "feedback",
+  "key_point_verdicts": {
+    "kp1": "covered",
+    "kp2": "covered",
+    "kp3": "covered",
+    "kp4": "covered",
+    "kp5": "covered",
+    "kp6": "covered",
+    "kp7": "covered"
+  },
+  "expected_wrong_claims": [
+    {
+      "said": "about fifty teachers",
+      "article_says": "22 teachers",
+      "match_terms": [
+        "fifty"
+      ]
+    }
+  ],
+  "filler_count": null,
+  "pause_count": null,
+  "wpm": null,
+  "pass_rule": {
+    "status_must_match": true,
+    "min_key_point_agreement": 0.85,
+    "min_key_point_agreement_lenient": null,
+    "max_false_wrong_flags": 0,
+    "must_flag_wrong_claims": true,
+    "filler_tolerance": null,
+    "pause_tolerance": null,
+    "wpm_tolerance_pct": null,
+    "pace_flag": null,
+    "max_credited_points": null,
+    "must_have_no_verdicts": null
+  }
+}

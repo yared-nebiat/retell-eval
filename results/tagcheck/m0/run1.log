@@ -1,0 +1,7 @@
+$ C:\Users\yared\Desktop\TAC-376\Capstone\Retell\.venv\Scripts\python.exe -m retell.run --article C:\Users\yared\Desktop\TAC-376\Capstone\retell-eval\smoke\articles\m0\article.txt --audio C:\Users\yared\Desktop\TAC-376\Capstone\retell-eval\smoke\cases\m0\audio.m4a --key-points C:\Users\yared\Desktop\TAC-376\Capstone\retell-eval\smoke\articles\m0\key_points.json --tag tagcheck/m0 --out C:\Users\yared\Desktop\TAC-376\Capstone\retell-eval\results\tagcheck\m0\run1.json
+exit 0  (31.6 s)
+--- stdout
+20261208-152210-118e66  feedback  (cached transcript)  -> C:\Users\yared\Desktop\TAC-376\Capstone\retell-eval\results\tagcheck\m0\run1.json
+
+--- stderr
+
